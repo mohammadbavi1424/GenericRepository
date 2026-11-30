@@ -1,609 +1,60 @@
-09/09/1405 08:28:24.889 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1,069ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [CreatorUserId] bigint NULL;
-dbug: 09/09/1405 08:28:24.889 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
+Applying migration '20261129103757_CreateExternalServiceWithRelationAndBaseEntityForFullAddit'.
+11/30/2026 09:49:54.860 RelationalEventId.MigrationApplying[20402] (Microsoft.EntityFrameworkCore.Migrations) 
+      Applying migration '20261129103757_CreateExternalServiceWithRelationAndBaseEntityForFullAddit'.
+dbug: 11/30/2026 09:49:55.233 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Opening connection to database 'CardIssuance' on server '192.168.213.106'.
+dbug: 11/30/2026 09:49:55.234 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Opened connection to database 'CardIssuance' on server '192.168.213.106'.
+dbug: 11/30/2026 09:49:55.237 RelationalEventId.TransactionStarting[20209] (Microsoft.EntityFrameworkCore.Database.Transaction) 
+      Beginning transaction with isolation level 'Unspecified'.
+dbug: 11/30/2026 09:49:55.247 RelationalEventId.TransactionStarted[20200] (Microsoft.EntityFrameworkCore.Database.Transaction) 
+      Began transaction with isolation level 'ReadCommitted'.
+dbug: 11/30/2026 09:49:55.250 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
       Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:24.889 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
+dbug: 11/30/2026 09:49:55.250 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
       Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:24.889 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
+dbug: 11/30/2026 09:49:55.252 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Initialized DbCommand for 'ExecuteNonQuery' (2ms).
+dbug: 11/30/2026 09:49:55.252 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
+      ALTER TABLE [CARD].[FileImportDetails] DROP CONSTRAINT [FK_FileImportDetails_FileImportLogs_FileImportLogId];
+11/30/2026 09:49:55.259 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      ALTER TABLE [CARD].[FileImportDetails] DROP CONSTRAINT [FK_FileImportDetails_FileImportLogs_FileImportLogId];
+dbug: 11/30/2026 09:49:55.259 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Creating DbCommand for 'ExecuteNonQuery'.
+dbug: 11/30/2026 09:49:55.260 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Created DbCommand for 'ExecuteNonQuery' (0ms).
+dbug: 11/30/2026 09:49:55.260 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
       Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:24.889 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
+dbug: 11/30/2026 09:49:55.917 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
       Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [DeleterUserId] bigint NULL;
-09/09/1405 08:28:24.890 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [DeleterUserId] bigint NULL;
-dbug: 09/09/1405 08:28:24.890 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:24.890 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:24.890 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:24.890 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [DeletionTime] datetime2 NULL;
-09/09/1405 08:28:24.891 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [DeletionTime] datetime2 NULL;
-dbug: 09/09/1405 08:28:24.891 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:25.792 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (901ms).
-dbug: 09/09/1405 08:28:25.792 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (901ms).
-dbug: 09/09/1405 08:28:25.793 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [IsDeleted] bit NOT NULL DEFAULT CAST(0 AS bit);
-09/09/1405 08:28:25.794 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [IsDeleted] bit NOT NULL DEFAULT CAST(0 AS bit);
-dbug: 09/09/1405 08:28:25.794 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:25.794 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:25.794 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:25.794 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [LastModificationTime] datetime2 NULL;
-09/09/1405 08:28:25.795 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [LastModificationTime] datetime2 NULL;
-dbug: 09/09/1405 08:28:25.795 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:25.795 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:25.795 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:26.792 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [LastModifierUserId] bigint NULL;
-09/09/1405 08:28:26.794 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (998ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [LastModifierUserId] bigint NULL;
-dbug: 09/09/1405 08:28:26.794 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:26.794 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:26.794 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:26.794 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [RowVersion] rowversion NULL;
-09/09/1405 08:28:26.795 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[TempFileImportInfoNewStructure] ADD [RowVersion] rowversion NULL;
-dbug: 09/09/1405 08:28:26.795 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:26.795 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:26.795 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:26.795 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      DECLARE @var74 sysname;
-      SELECT @var74 = [d].[name]
-      FROM [sys].[default_constraints] [d]
-      INNER JOIN [sys].[columns] [c] ON [d].[parent_column_id] = [c].[column_id] AND [d].[parent_object_id] = [c].[object_id]
-      WHERE ([d].[parent_object_id] = OBJECT_ID(N'[CARD].[OnlineCardRequestInfo]') AND [c].[name] = N'RequestDate');
-      IF @var74 IS NOT NULL EXEC(N'ALTER TABLE [CARD].[OnlineCardRequestInfo] DROP CONSTRAINT [' + @var74 + '];');
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ALTER COLUMN [RequestDate] nvarchar(max) NULL;
-09/09/1405 08:28:28.716 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1,921ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      DECLARE @var74 sysname;
-      SELECT @var74 = [d].[name]
-      FROM [sys].[default_constraints] [d]
-      INNER JOIN [sys].[columns] [c] ON [d].[parent_column_id] = [c].[column_id] AND [d].[parent_object_id] = [c].[object_id]
-      WHERE ([d].[parent_object_id] = OBJECT_ID(N'[CARD].[OnlineCardRequestInfo]') AND [c].[name] = N'RequestDate');
-      IF @var74 IS NOT NULL EXEC(N'ALTER TABLE [CARD].[OnlineCardRequestInfo] DROP CONSTRAINT [' + @var74 + '];');
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ALTER COLUMN [RequestDate] nvarchar(max) NULL;
-dbug: 09/09/1405 08:28:28.716 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:28.716 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:28.716 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:28.716 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [CreationTime] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
-09/09/1405 08:28:28.718 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [CreationTime] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
-dbug: 09/09/1405 08:28:28.718 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:29.672 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:29.672 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (953ms).
-dbug: 09/09/1405 08:28:29.672 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [CreatorUserId] bigint NULL;
-09/09/1405 08:28:29.673 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [CreatorUserId] bigint NULL;
-dbug: 09/09/1405 08:28:29.673 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:29.673 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:29.673 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:29.673 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [DeleterUserId] bigint NULL;
-09/09/1405 08:28:29.674 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [DeleterUserId] bigint NULL;
-dbug: 09/09/1405 08:28:29.674 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:29.674 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:29.674 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:29.674 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [DeletionTime] datetime2 NULL;
-09/09/1405 08:28:30.921 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1,246ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [DeletionTime] datetime2 NULL;
-dbug: 09/09/1405 08:28:30.921 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:30.921 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:30.921 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:30.921 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [IsDeleted] bit NOT NULL DEFAULT CAST(0 AS bit);
-09/09/1405 08:28:30.922 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [IsDeleted] bit NOT NULL DEFAULT CAST(0 AS bit);
-dbug: 09/09/1405 08:28:30.922 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:30.923 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:30.923 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:30.923 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [LastModificationTime] datetime2 NULL;
-09/09/1405 08:28:30.923 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [LastModificationTime] datetime2 NULL;
-dbug: 09/09/1405 08:28:30.923 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:31.831 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (906ms).
-dbug: 09/09/1405 08:28:31.831 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (907ms).
-dbug: 09/09/1405 08:28:31.831 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [LastModifierUserId] bigint NULL;
-09/09/1405 08:28:31.832 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [LastModifierUserId] bigint NULL;
-dbug: 09/09/1405 08:28:31.832 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:31.832 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:31.832 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:31.832 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [RegisterAt] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
-09/09/1405 08:28:31.833 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [RegisterAt] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
-dbug: 09/09/1405 08:28:31.833 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:31.833 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:31.833 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:32.808 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [RowVersion] rowversion NULL;
-09/09/1405 08:28:32.809 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (976ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[OnlineCardRequestInfo] ADD [RowVersion] rowversion NULL;
-dbug: 09/09/1405 08:28:32.809 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:32.809 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:32.809 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:32.809 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [CreationTime] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
-09/09/1405 08:28:32.813 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [CreationTime] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
-dbug: 09/09/1405 08:28:32.813 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:32.813 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:32.813 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:32.813 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [CreatorUserId] bigint NULL;
-09/09/1405 08:28:32.815 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [CreatorUserId] bigint NULL;
-dbug: 09/09/1405 08:28:33.762 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:33.762 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:33.762 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:33.762 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [DeleterUserId] bigint NULL;
-09/09/1405 08:28:33.763 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [DeleterUserId] bigint NULL;
-dbug: 09/09/1405 08:28:33.763 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:33.763 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:33.763 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:33.763 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [DeletionTime] datetime2 NULL;
-09/09/1405 08:28:33.764 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [DeletionTime] datetime2 NULL;
-dbug: 09/09/1405 08:28:33.765 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:33.765 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:33.765 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:34.636 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [IsDeleted] bit NOT NULL DEFAULT CAST(0 AS bit);
-09/09/1405 08:28:34.638 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (873ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [IsDeleted] bit NOT NULL DEFAULT CAST(0 AS bit);
-dbug: 09/09/1405 08:28:34.638 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:34.638 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:34.638 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:34.638 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [LastModificationTime] datetime2 NULL;
-09/09/1405 08:28:34.639 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [LastModificationTime] datetime2 NULL;
-dbug: 09/09/1405 08:28:34.639 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:34.640 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:34.640 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:34.640 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [LastModifierUserId] bigint NULL;
-09/09/1405 08:28:34.641 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [LastModifierUserId] bigint NULL;
-dbug: 09/09/1405 08:28:35.665 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:35.665 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (1023ms).
-dbug: 09/09/1405 08:28:35.665 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (1024ms).
-dbug: 09/09/1405 08:28:35.665 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [RowVersion] rowversion NULL;
-09/09/1405 08:28:35.666 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[Branchs] ADD [RowVersion] rowversion NULL;
-dbug: 09/09/1405 08:28:35.666 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:35.666 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:35.666 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:35.666 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ApiKey] nvarchar(200) NULL;
-09/09/1405 08:28:35.667 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ApiKey] nvarchar(200) NULL;
-dbug: 09/09/1405 08:28:35.667 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:35.667 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:35.667 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:35.667 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [AuthorizationType] nvarchar(100) NULL;
-09/09/1405 08:28:36.611 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (944ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [AuthorizationType] nvarchar(100) NULL;
-dbug: 09/09/1405 08:28:36.611 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:36.611 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:36.611 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:36.612 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [CreationTime] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
-09/09/1405 08:28:36.613 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [CreationTime] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
-dbug: 09/09/1405 08:28:36.613 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:36.613 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:36.613 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:36.613 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [CreatorUserId] bigint NULL;
-09/09/1405 08:28:36.614 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [CreatorUserId] bigint NULL;
-dbug: 09/09/1405 08:28:36.614 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:37.551 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (936ms).
-dbug: 09/09/1405 08:28:37.551 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (936ms).
-dbug: 09/09/1405 08:28:37.551 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [DeathTime] int NULL;
-09/09/1405 08:28:37.552 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [DeathTime] int NULL;
-dbug: 09/09/1405 08:28:37.552 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:37.552 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:37.552 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:37.552 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [DeleterUserId] bigint NULL;
-09/09/1405 08:28:37.554 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [DeleterUserId] bigint NULL;
-dbug: 09/09/1405 08:28:37.554 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:37.554 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:37.554 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:37.554 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [DeletionTime] datetime2 NULL;
-09/09/1405 08:28:38.480 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (926ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [DeletionTime] datetime2 NULL;
-dbug: 09/09/1405 08:28:38.480 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:38.480 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:38.480 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:38.480 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [IsDeleted] bit NOT NULL DEFAULT CAST(0 AS bit);
-09/09/1405 08:28:38.482 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [IsDeleted] bit NOT NULL DEFAULT CAST(0 AS bit);
-dbug: 09/09/1405 08:28:38.482 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:38.482 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:38.482 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:38.482 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [LastModificationTime] datetime2 NULL;
-09/09/1405 08:28:38.483 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [LastModificationTime] datetime2 NULL;
-dbug: 09/09/1405 08:28:38.484 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:39.454 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:39.454 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (969ms).
-dbug: 09/09/1405 08:28:39.454 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [LastModifierUserId] bigint NULL;
-09/09/1405 08:28:39.455 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [LastModifierUserId] bigint NULL;
-dbug: 09/09/1405 08:28:39.455 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:39.455 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:39.455 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:39.455 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [MaxTry] int NULL;
-09/09/1405 08:28:39.456 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [MaxTry] int NULL;
-dbug: 09/09/1405 08:28:39.456 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:39.456 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:39.456 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:39.456 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [Password] nvarchar(100) NULL;
-09/09/1405 08:28:40.440 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [Password] nvarchar(100) NULL;
-dbug: 09/09/1405 08:28:40.440 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:40.440 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:40.440 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:40.440 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [RowVersion] rowversion NULL;
-09/09/1405 08:28:40.442 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [RowVersion] rowversion NULL;
-dbug: 09/09/1405 08:28:40.442 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:40.442 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:40.442 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:40.442 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceApiUrl] nvarchar(1000) NULL;
-09/09/1405 08:28:40.443 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceApiUrl] nvarchar(1000) NULL;
-dbug: 09/09/1405 08:28:40.443 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:40.443 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:40.443 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:41.403 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceBaseUrl] nvarchar(500) NULL;
-09/09/1405 08:28:41.404 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceBaseUrl] nvarchar(500) NULL;
-dbug: 09/09/1405 08:28:41.404 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:41.404 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:41.404 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:41.404 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceCode] nvarchar(8) NULL;
-09/09/1405 08:28:41.405 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceCode] nvarchar(8) NULL;
-dbug: 09/09/1405 08:28:41.405 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:41.405 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:41.405 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:41.405 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceNameEn] nvarchar(200) NULL;
-09/09/1405 08:28:41.406 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceNameEn] nvarchar(200) NULL;
-dbug: 09/09/1405 08:28:42.376 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:42.376 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:42.376 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:42.376 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceNameFa] nvarchar(200) NULL;
-09/09/1405 08:28:42.377 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [ServiceNameFa] nvarchar(200) NULL;
-dbug: 09/09/1405 08:28:42.377 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:42.377 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:42.377 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:42.377 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [Token] nvarchar(2000) NULL;
-09/09/1405 08:28:42.378 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [Token] nvarchar(2000) NULL;
-dbug: 09/09/1405 08:28:42.378 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:42.378 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:42.379 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:43.278 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [UserName] nvarchar(100) NULL;
-09/09/1405 08:28:43.279 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (900ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [UserName] nvarchar(100) NULL;
-dbug: 09/09/1405 08:28:43.279 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:43.279 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:43.279 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:43.279 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [UsingTimeSpan] int NULL;
-09/09/1405 08:28:43.280 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[ApiLogs] ADD [UsingTimeSpan] int NULL;
-dbug: 09/09/1405 08:28:43.280 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 09/09/1405 08:28:43.280 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:43.280 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 09/09/1405 08:28:43.280 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      DECLARE @var75 sysname;
-      SELECT @var75 = [d].[name]
-      FROM [sys].[default_constraints] [d]
-      INNER JOIN [sys].[columns] [c] ON [d].[parent_column_id] = [c].[column_id] AND [d].[parent_object_id] = [c].[object_id]
-      WHERE ([d].[parent_object_id] = OBJECT_ID(N'[CARD].[ApiErrorStatus]') AND [c].[name] = N'Id');
-      IF @var75 IS NOT NULL EXEC(N'ALTER TABLE [CARD].[ApiErrorStatus] DROP CONSTRAINT [' + @var75 + '];');
-      ALTER TABLE [CARD].[ApiErrorStatus] ALTER COLUMN [Id] bigint NOT NULL;
-Failed executing DbCommand (1,058ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-DECLARE @var75 sysname;
-SELECT @var75 = [d].[name]
-FROM [sys].[default_constraints] [d]
-INNER JOIN [sys].[columns] [c] ON [d].[parent_column_id] = [c].[column_id] AND [d].[parent_object_id] = [c].[object_id]
-WHERE ([d].[parent_object_id] = OBJECT_ID(N'[CARD].[ApiErrorStatus]') AND [c].[name] = N'Id');
-IF @var75 IS NOT NULL EXEC(N'ALTER TABLE [CARD].[ApiErrorStatus] DROP CONSTRAINT [' + @var75 + '];');
-ALTER TABLE [CARD].[ApiErrorStatus] ALTER COLUMN [Id] bigint NOT NULL;
-fail: 09/09/1405 08:28:44.339 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Failed executing DbCommand (1,058ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      DECLARE @var75 sysname;
-      SELECT @var75 = [d].[name]
-      FROM [sys].[default_constraints] [d]
-      INNER JOIN [sys].[columns] [c] ON [d].[parent_column_id] = [c].[column_id] AND [d].[parent_object_id] = [c].[object_id]
-      WHERE ([d].[parent_object_id] = OBJECT_ID(N'[CARD].[ApiErrorStatus]') AND [c].[name] = N'Id');
-      IF @var75 IS NOT NULL EXEC(N'ALTER TABLE [CARD].[ApiErrorStatus] DROP CONSTRAINT [' + @var75 + '];');
-      ALTER TABLE [CARD].[ApiErrorStatus] ALTER COLUMN [Id] bigint NOT NULL;
-dbug: 09/09/1405 08:28:44.339 RelationalEventId.TransactionDisposed[20204] (Microsoft.EntityFrameworkCore.Database.Transaction) 
+      ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
+Failed executing DbCommand (667ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
+fail: 11/30/2026 09:49:55.931 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (667ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
+dbug: 11/30/2026 09:49:55.936 RelationalEventId.TransactionDisposed[20204] (Microsoft.EntityFrameworkCore.Database.Transaction) 
       Disposing transaction.
-dbug: 09/09/1405 08:28:44.339 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuanceForCompare' on server '.\sql2022'.
-dbug: 09/09/1405 08:28:44.339 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuanceForCompare' on server '.\sql2022' (0ms).
-dbug: 09/09/1405 08:28:44.341 CoreEventId.ContextDisposed[10407] (Microsoft.EntityFrameworkCore.Infrastructure) 
+dbug: 11/30/2026 09:49:55.937 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Closing connection to database 'CardIssuance' on server '192.168.213.106'.
+dbug: 11/30/2026 09:49:55.938 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Closed connection to database 'CardIssuance' on server '192.168.213.106' (0ms).
+dbug: 11/30/2026 09:49:55.942 CoreEventId.ContextDisposed[10407] (Microsoft.EntityFrameworkCore.Infrastructure) 
       'CardIssuanceWebDbContext' disposed.
-dbug: 09/09/1405 08:28:44.342 RelationalEventId.ConnectionDisposing[20007] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Disposing connection to database 'CardIssuanceForCompare' on server '.\sql2022'.
-dbug: 09/09/1405 08:28:44.342 RelationalEventId.ConnectionDisposed[20008] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Disposed connection to database '' on server '' (0ms).
-Microsoft.Data.SqlClient.SqlException (0x80131904): The object 'PK_ApiErrorStatus' is dependent on column 'Id'.
-ALTER TABLE ALTER COLUMN Id failed because one or more objects access this column.
+dbug: 11/30/2026 09:49:55.946 RelationalEventId.ConnectionDisposing[20007] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Disposing connection to database 'CardIssuance' on server '192.168.213.106'.
+dbug: 11/30/2026 09:49:55.947 RelationalEventId.ConnectionDisposed[20008] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Disposed connection to database '' on server '' (2ms).
+Microsoft.Data.SqlClient.SqlException (0x80131904): 'FK_FileImportLogs_FileTypeConfigs_FileType' is not a constraint.
+Could not drop constraint. See previous errors.
    at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
    at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
    at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
    at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
    at Microsoft.Data.SqlClient.SqlCommand.RunExecuteNonQueryTds(String methodName, Boolean isAsync, Int32 timeout, Boolean asyncWrite)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
    at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
    at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQuery(RelationalCommandParameterObject parameterObject)
    at Microsoft.EntityFrameworkCore.Migrations.MigrationCommand.ExecuteNonQuery(IRelationalConnection connection, IReadOnlyDictionary`2 parameterValues)
@@ -613,7 +64,76 @@ ALTER TABLE ALTER COLUMN Id failed because one or more objects access this colum
    at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabaseImpl(String targetMigration, String connectionString, String contextType)
    at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabase.<>c__DisplayClass0_0.<.ctor>b__0()
    at Microsoft.EntityFrameworkCore.Design.OperationExecutor.OperationBase.Execute(Action action)
-ClientConnectionId:537cc105-6017-4cfd-9bb9-dae5b596e504
-Error Number:5074,State:1,Class:16
-The object 'PK_ApiErrorStatus' is dependent on column 'Id'.
-ALTER TABLE ALTER COLUMN Id failed because one or more objects access this column.
+ClientConnectionId:8fde8b7e-8790-4fb0-8ec8-e2eac80e3402
+Error Number:3728,State:1,Class:16
+'FK_FileImportLogs_FileTypeConfigs_FileType' is not a constraint.
+Could not drop constraint. See previous errors.Applying migration '20261129103757_CreateExternalServiceWithRelationAndBaseEntityForFullAddit'.
+11/30/2026 09:49:54.860 RelationalEventId.MigrationApplying[20402] (Microsoft.EntityFrameworkCore.Migrations) 
+      Applying migration '20261129103757_CreateExternalServiceWithRelationAndBaseEntityForFullAddit'.
+dbug: 11/30/2026 09:49:55.233 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Opening connection to database 'CardIssuance' on server '192.168.213.106'.
+dbug: 11/30/2026 09:49:55.234 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Opened connection to database 'CardIssuance' on server '192.168.213.106'.
+dbug: 11/30/2026 09:49:55.237 RelationalEventId.TransactionStarting[20209] (Microsoft.EntityFrameworkCore.Database.Transaction) 
+      Beginning transaction with isolation level 'Unspecified'.
+dbug: 11/30/2026 09:49:55.247 RelationalEventId.TransactionStarted[20200] (Microsoft.EntityFrameworkCore.Database.Transaction) 
+      Began transaction with isolation level 'ReadCommitted'.
+dbug: 11/30/2026 09:49:55.250 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Creating DbCommand for 'ExecuteNonQuery'.
+dbug: 11/30/2026 09:49:55.250 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Created DbCommand for 'ExecuteNonQuery' (0ms).
+dbug: 11/30/2026 09:49:55.252 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Initialized DbCommand for 'ExecuteNonQuery' (2ms).
+dbug: 11/30/2026 09:49:55.252 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
+      ALTER TABLE [CARD].[FileImportDetails] DROP CONSTRAINT [FK_FileImportDetails_FileImportLogs_FileImportLogId];
+11/30/2026 09:49:55.259 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      ALTER TABLE [CARD].[FileImportDetails] DROP CONSTRAINT [FK_FileImportDetails_FileImportLogs_FileImportLogId];
+dbug: 11/30/2026 09:49:55.259 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Creating DbCommand for 'ExecuteNonQuery'.
+dbug: 11/30/2026 09:49:55.260 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Created DbCommand for 'ExecuteNonQuery' (0ms).
+dbug: 11/30/2026 09:49:55.260 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+dbug: 11/30/2026 09:49:55.917 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
+      ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
+Failed executing DbCommand (667ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
+fail: 11/30/2026 09:49:55.931 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (667ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
+dbug: 11/30/2026 09:49:55.936 RelationalEventId.TransactionDisposed[20204] (Microsoft.EntityFrameworkCore.Database.Transaction) 
+      Disposing transaction.
+dbug: 11/30/2026 09:49:55.937 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Closing connection to database 'CardIssuance' on server '192.168.213.106'.
+dbug: 11/30/2026 09:49:55.938 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Closed connection to database 'CardIssuance' on server '192.168.213.106' (0ms).
+dbug: 11/30/2026 09:49:55.942 CoreEventId.ContextDisposed[10407] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      'CardIssuanceWebDbContext' disposed.
+dbug: 11/30/2026 09:49:55.946 RelationalEventId.ConnectionDisposing[20007] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Disposing connection to database 'CardIssuance' on server '192.168.213.106'.
+dbug: 11/30/2026 09:49:55.947 RelationalEventId.ConnectionDisposed[20008] (Microsoft.EntityFrameworkCore.Database.Connection) 
+      Disposed connection to database '' on server '' (2ms).
+Microsoft.Data.SqlClient.SqlException (0x80131904): 'FK_FileImportLogs_FileTypeConfigs_FileType' is not a constraint.
+Could not drop constraint. See previous errors.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteNonQueryTds(String methodName, Boolean isAsync, Int32 timeout, Boolean asyncWrite)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQuery(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationCommand.ExecuteNonQuery(IRelationalConnection connection, IReadOnlyDictionary`2 parameterValues)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQuery(IEnumerable`1 migrationCommands, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.Migrate(String targetMigration)
+   at Microsoft.EntityFrameworkCore.Design.Internal.MigrationsOperations.UpdateDatabase(String targetMigration, String connectionString, String contextType)
+   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabaseImpl(String targetMigration, String connectionString, String contextType)
+   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabase.<>c__DisplayClass0_0.<.ctor>b__0()
+   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.OperationBase.Execute(Action action)
+ClientConnectionId:8fde8b7e-8790-4fb0-8ec8-e2eac80e3402
+Error Number:3728,State:1,Class:16
+'FK_FileImportLogs_FileTypeConfigs_FileType' is not a constraint.
+Could not drop constraint. See previous errors.
