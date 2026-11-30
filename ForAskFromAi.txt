@@ -1,264 +1,4377 @@
-Build started...
-Build succeeded.
-dbug: 23/08/1405 07:38:06.089 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'Branch' to 'FileImportDetail' has been configured by convention because there are multiple properties on one entity type - {'FileImportDetailBranch1', 'FileImportDetailBranch2'} that could be matched with the properties on the other entity type - {'Branch1', 'Branch2'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.208 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'FileImportDetail' to 'Branch' has been configured by convention because there are multiple properties on one entity type - {'Branch1', 'Branch2'} that could be matched with the properties on the other entity type - {'FileImportDetailBranch1', 'FileImportDetailBranch2'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.248 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'User' to 'User' has been configured by convention because there are multiple properties on one entity type - {'CreatorUser'} that could be matched with the properties on the other entity type - {'DeleterUser', 'LastModifierUser'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.262 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'User' to 'User' has been configured by convention because there are multiple properties on one entity type - {'CreatorUser'} that could be matched with the properties on the other entity type - {'DeleterUser', 'LastModifierUser'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.266 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'User' to 'User' has been configured by convention because there are multiple properties on one entity type - {'CreatorUser'} that could be matched with the properties on the other entity type - {'DeleterUser', 'LastModifierUser'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.269 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'User' to 'User' has been configured by convention because there are multiple properties on one entity type - {'CreatorUser'} that could be matched with the properties on the other entity type - {'DeleterUser', 'LastModifierUser'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.270 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'User' to 'User' has been configured by convention because there are multiple properties on one entity type - {'CreatorUser'} that could be matched with the properties on the other entity type - {'DeleterUser', 'LastModifierUser'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.276 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'User' to 'User' has been configured by convention because there are multiple properties on one entity type - {'CreatorUser'} that could be matched with the properties on the other entity type - {'DeleterUser', 'LastModifierUser'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.277 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'User' to 'User' has been configured by convention because there are multiple properties on one entity type - {'CreatorUser'} that could be matched with the properties on the other entity type - {'DeleterUser', 'LastModifierUser'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.640 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'User' to 'User' has been configured by convention because there are multiple properties on one entity type - {'CreatorUser'} that could be matched with the properties on the other entity type - {'DeleterUser', 'LastModifierUser'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.695 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'FileImportDetail' to 'Branch' has been configured by convention because there are multiple properties on one entity type - {'Branch1', 'Branch2'} that could be matched with the properties on the other entity type - {'FileImportDetailBranch1', 'FileImportDetailBranch2'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-dbug: 23/08/1405 07:38:06.696 CoreEventId.MultipleNavigationProperties[10607] (Microsoft.EntityFrameworkCore.Model) 
-      No relationship from 'Branch' to 'FileImportDetail' has been configured by convention because there are multiple properties on one entity type - {'FileImportDetailBranch1', 'FileImportDetailBranch2'} that could be matched with the properties on the other entity type - {'Branch1', 'Branch2'}. This message can be disregarded if explicit configuration has been specified in 'OnModelCreating'.
-23/08/1405 07:38:06.920 CoreEventId.PossibleIncorrectRequiredNavigationWithQueryFilterInteractionWarning[10622] (Microsoft.EntityFrameworkCore.Model.Validation) 
-      Entity 'FileSnapShot' has a global query filter defined and is the required end of a relationship with the entity 'FileSnapShotHistory'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
-dbug: 23/08/1405 07:38:07.039 CoreEventId.ShadowPropertyCreated[10600] (Microsoft.EntityFrameworkCore.Model.Validation) 
-      The property 'FeatureSetting.Discriminator' was created in shadow state because there are no eligible CLR members with a matching name.
-23/08/1405 07:38:07.087 RelationalEventId.ModelValidationKeyDefaultValueWarning[20600] (Microsoft.EntityFrameworkCore.Model.Validation) 
-      Property 'Id' on entity type 'ApiLogs' is part of a primary or alternate key, but has a constant default value set. Constant default values are not useful for primary or alternate keys since these properties must always have non-null unique values.
-23/08/1405 07:38:07.093 SqlServerEventId.DecimalTypeDefaultWarning[30000] (Microsoft.EntityFrameworkCore.Model.Validation) 
-      No store type was specified for the decimal property 'CreditAmount' on entity type 'ImportFileInfo'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
-23/08/1405 07:38:07.093 SqlServerEventId.DecimalTypeDefaultWarning[30000] (Microsoft.EntityFrameworkCore.Model.Validation) 
-      No store type was specified for the decimal property 'DebitAmount' on entity type 'ImportFileInfo'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
-dbug: 23/08/1405 07:38:07.330 CoreEventId.ContextInitialized[10403] (Microsoft.EntityFrameworkCore.Infrastructure) 
-      Entity Framework Core 8.0.16 initialized 'CardIssuanceWebDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.16' with options: None
-dbug: 23/08/1405 07:38:07.348 RelationalEventId.ConnectionCreating[20005] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Creating DbConnection.
-dbug: 23/08/1405 07:38:07.387 RelationalEventId.ConnectionCreated[20006] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Created DbConnection. (36ms).
-dbug: 23/08/1405 07:38:07.389 RelationalEventId.MigrateUsingConnection[20400] (Microsoft.EntityFrameworkCore.Migrations) 
-      Migrating using database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.397 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opening connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.540 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opened connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.545 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 23/08/1405 07:38:07.551 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (4ms).
-dbug: 23/08/1405 07:38:07.552 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (9ms).
-dbug: 23/08/1405 07:38:07.557 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT 1
-23/08/1405 07:38:07.579 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (20ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT 1
-dbug: 23/08/1405 07:38:07.581 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.587 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuanceTest' on server '.\sql2022' (4ms).
-dbug: 23/08/1405 07:38:07.589 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteScalar'.
-dbug: 23/08/1405 07:38:07.589 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteScalar' (0ms).
-dbug: 23/08/1405 07:38:07.589 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteScalar' (0ms).
-dbug: 23/08/1405 07:38:07.589 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opening connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.590 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opened connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.590 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
-23/08/1405 07:38:07.604 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
-dbug: 23/08/1405 07:38:07.625 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.626 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuanceTest' on server '.\sql2022' (0ms).
-dbug: 23/08/1405 07:38:07.627 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opening connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.627 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opened connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.627 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 23/08/1405 07:38:07.627 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 23/08/1405 07:38:07.627 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 23/08/1405 07:38:07.627 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT 1
-23/08/1405 07:38:07.628 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT 1
-dbug: 23/08/1405 07:38:07.628 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:07.628 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuanceTest' on server '.\sql2022' (0ms).
-dbug: 23/08/1405 07:38:07.629 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteScalar'.
-dbug: 23/08/1405 07:38:07.629 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteScalar' (0ms).
-dbug: 23/08/1405 07:38:07.629 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteScalar' (0ms).
-dbug: 23/08/1405 07:38:08.594 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opening connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:08.594 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opened connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:08.594 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
-23/08/1405 07:38:08.595 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
-dbug: 23/08/1405 07:38:08.595 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:08.595 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuanceTest' on server '.\sql2022' (0ms).
-dbug: 23/08/1405 07:38:08.605 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opening connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:08.605 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opened connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:08.605 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteReader'.
-dbug: 23/08/1405 07:38:08.606 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteReader' (0ms).
-dbug: 23/08/1405 07:38:08.606 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteReader' (0ms).
-dbug: 23/08/1405 07:38:08.606 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT [MigrationId], [ProductVersion]
-      FROM [__EFMigrationsHistory]
-      ORDER BY [MigrationId];
-23/08/1405 07:38:08.610 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      SELECT [MigrationId], [ProductVersion]
-      FROM [__EFMigrationsHistory]
-      ORDER BY [MigrationId];
-dbug: 23/08/1405 07:38:09.658 RelationalEventId.DataReaderClosing[20301] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Closing data reader to 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:09.660 RelationalEventId.DataReaderDisposing[20300] (Microsoft.EntityFrameworkCore.Database.Command) 
-      A data reader for 'CardIssuanceTest' on server '.\sql2022' is being disposed after spending 2ms reading results.
-dbug: 23/08/1405 07:38:09.660 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:09.660 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuanceTest' on server '.\sql2022' (0ms).
-Applying migration '20261110135119_StateAndOperation2'.
-23/08/1405 07:38:09.671 RelationalEventId.MigrationApplying[20402] (Microsoft.EntityFrameworkCore.Migrations) 
-      Applying migration '20261110135119_StateAndOperation2'.
-dbug: 23/08/1405 07:38:09.891 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opening connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:09.891 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opened connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:09.893 RelationalEventId.TransactionStarting[20209] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Beginning transaction with isolation level 'Unspecified'.
-dbug: 23/08/1405 07:38:09.898 RelationalEventId.TransactionStarted[20200] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Began transaction with isolation level 'ReadCommitted'.
-dbug: 23/08/1405 07:38:09.898 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 23/08/1405 07:38:09.899 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 23/08/1405 07:38:09.899 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 23/08/1405 07:38:09.899 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      CREATE TABLE [CARD].[Operations] (
-          [Id] bigint NOT NULL IDENTITY,
-          [OperationEngName] nvarchar(max) NOT NULL,
-          [OperationFaName] nvarchar(max) NOT NULL,
-          [OperationCode] nvarchar(max) NOT NULL,
-          CONSTRAINT [PK_Operations] PRIMARY KEY ([Id])
-      );
-23/08/1405 07:38:10.599 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (699ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      CREATE TABLE [CARD].[Operations] (
-          [Id] bigint NOT NULL IDENTITY,
-          [OperationEngName] nvarchar(max) NOT NULL,
-          [OperationFaName] nvarchar(max) NOT NULL,
-          [OperationCode] nvarchar(max) NOT NULL,
-          CONSTRAINT [PK_Operations] PRIMARY KEY ([Id])
-      );
-dbug: 23/08/1405 07:38:10.599 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 23/08/1405 07:38:10.599 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 23/08/1405 07:38:10.599 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 23/08/1405 07:38:10.600 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      CREATE TABLE [CARD].[States] (
-          [Id] bigint NOT NULL IDENTITY,
-          [StateName] nvarchar(max) NOT NULL,
-          [StateMessage] nvarchar(max) NOT NULL,
-          [StateCode] nvarchar(max) NOT NULL,
-          [MessageColor] nvarchar(max) NOT NULL,
-          [BackgroundColor] nvarchar(max) NOT NULL,
-          [OperationId] bigint NOT NULL,
-          CONSTRAINT [PK_States] PRIMARY KEY ([Id]),
-          CONSTRAINT [FK_States_Operations_OperationId] FOREIGN KEY ([OperationId]) REFERENCES [CARD].[Operations] ([Id]) ON DELETE NO ACTION
-      );
-23/08/1405 07:38:10.602 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      CREATE TABLE [CARD].[States] (
-          [Id] bigint NOT NULL IDENTITY,
-          [StateName] nvarchar(max) NOT NULL,
-          [StateMessage] nvarchar(max) NOT NULL,
-          [StateCode] nvarchar(max) NOT NULL,
-          [MessageColor] nvarchar(max) NOT NULL,
-          [BackgroundColor] nvarchar(max) NOT NULL,
-          [OperationId] bigint NOT NULL,
-          CONSTRAINT [PK_States] PRIMARY KEY ([Id]),
-          CONSTRAINT [FK_States_Operations_OperationId] FOREIGN KEY ([OperationId]) REFERENCES [CARD].[Operations] ([Id]) ON DELETE NO ACTION
-      );
-dbug: 23/08/1405 07:38:11.593 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 23/08/1405 07:38:11.593 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 23/08/1405 07:38:11.593 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 23/08/1405 07:38:11.593 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [States] DROP CONSTRAINT [FK_State_Operation_OperationId];
-Failed executing DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-ALTER TABLE [States] DROP CONSTRAINT [FK_State_Operation_OperationId];
-fail: 23/08/1405 07:38:11.599 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Failed executing DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [States] DROP CONSTRAINT [FK_State_Operation_OperationId];
-dbug: 23/08/1405 07:38:11.602 RelationalEventId.TransactionDisposed[20204] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Disposing transaction.
-dbug: 23/08/1405 07:38:11.602 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:11.602 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuanceTest' on server '.\sql2022' (0ms).
-dbug: 23/08/1405 07:38:11.603 CoreEventId.ContextDisposed[10407] (Microsoft.EntityFrameworkCore.Infrastructure) 
-      'CardIssuanceWebDbContext' disposed.
-dbug: 23/08/1405 07:38:11.605 RelationalEventId.ConnectionDisposing[20007] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Disposing connection to database 'CardIssuanceTest' on server '.\sql2022'.
-dbug: 23/08/1405 07:38:11.606 RelationalEventId.ConnectionDisposed[20008] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Disposed connection to database '' on server '' (0ms).
-Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot find the object "States" because it does not exist or you do not have permissions.
-   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
-   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
-   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
-   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
-   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteNonQueryTds(String methodName, Boolean isAsync, Int32 timeout, Boolean asyncWrite)
-   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
-   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
-   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQuery(RelationalCommandParameterObject parameterObject)
-   at Microsoft.EntityFrameworkCore.Migrations.MigrationCommand.ExecuteNonQuery(IRelationalConnection connection, IReadOnlyDictionary`2 parameterValues)
-   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQuery(IEnumerable`1 migrationCommands, IRelationalConnection connection)
-   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.Migrate(String targetMigration)
-   at Microsoft.EntityFrameworkCore.Design.Internal.MigrationsOperations.UpdateDatabase(String targetMigration, String connectionString, String contextType)
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabaseImpl(String targetMigration, String connectionString, String contextType)
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabase.<>c__DisplayClass0_0.<.ctor>b__0()
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.OperationBase.Execute(Action action)
-ClientConnectionId:4890e07d-55fa-4767-a97b-582846cf2733
-Error Number:4902,State:1,Class:16
-Cannot find the object "States" because it does not exist or you do not have permissions.
+using System;
+using Microsoft.EntityFrameworkCore.Migrations;
+
+#nullable disable
+
+namespace DPK.CardIssuanceWeb.EntityFrameworkCore.Migrations
+{
+    /// <inheritdoc />
+    public partial class CreateExternalServiceWithRelationAndBaseEntityForFullAddit : Migration
+    {
+        /// <inheritdoc />
+        protected override void Up(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.DropForeignKey(
+                name: "FK_FileImportDetails_FileImportLogs_FileImportLogId",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropForeignKey(
+                name: "FK_FileImportLogs_FileTypeConfigs_FileType",
+                schema: "CARD",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropForeignKey(
+                name: "FK_FileImportLogs_States_StateId",
+                schema: "CARD",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "EcexptionJson",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ExcutionTime",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "IsSuccess",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "RequestBody",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ResponseBody",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ResponseTime",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ServiceName",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "Url",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "AddressUTF",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "BranchAddress1",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "BranchAddress2",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "BranchAddressUTF",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "BranchName1",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "BranchName2",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "BranchNameUTF",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "CardNameUTF",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "FirstNameUTF",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "LastNameUTF",
+                schema: "CARD",
+                table: "FileImportDetails");
+
+            migrationBuilder.RenameTable(
+                name: "TempFileImportInfo",
+                schema: "CARD",
+                newName: "TempFileImportInfo");
+
+            migrationBuilder.RenameTable(
+                name: "States",
+                schema: "CARD",
+                newName: "States");
+
+            migrationBuilder.RenameTable(
+                name: "Operations",
+                schema: "CARD",
+                newName: "Operations");
+
+            migrationBuilder.RenameTable(
+                name: "ImportFileInfo",
+                schema: "CARD",
+                newName: "ImportFileInfo");
+
+            migrationBuilder.RenameTable(
+                name: "FileImportLogs",
+                schema: "CARD",
+                newName: "FileImportLogs");
+
+            migrationBuilder.RenameTable(
+                name: "FileImportDetails",
+                schema: "CARD",
+                newName: "FileImportDetails");
+
+            migrationBuilder.RenameColumn(
+                name: "TransCnt",
+                table: "FileImportLogs",
+                newName: "TransactionCount");
+
+            migrationBuilder.RenameColumn(
+                name: "SendDataGroup",
+                table: "FileImportLogs",
+                newName: "SendDataGroupId");
+
+            migrationBuilder.RenameColumn(
+                name: "IsUpdateMande",
+                table: "FileImportLogs",
+                newName: "IsUpdateRemaing");
+
+            migrationBuilder.RenameColumn(
+                name: "FileType",
+                table: "FileImportLogs",
+                newName: "FileTypeConfigId");
+
+            migrationBuilder.RenameColumn(
+                name: "FileGroup",
+                table: "FileImportLogs",
+                newName: "FileGroupId");
+
+            migrationBuilder.RenameIndex(
+                name: "IX_FileImportLogs_FileType",
+                table: "FileImportLogs",
+                newName: "IX_FileImportLogs_FileTypeConfigId");
+
+            migrationBuilder.RenameColumn(
+                name: "CVV2",
+                table: "FileImportDetails",
+                newName: "Cvv2");
+
+            migrationBuilder.RenameColumn(
+                name: "CVV",
+                table: "FileImportDetails",
+                newName: "Cvv");
+
+            migrationBuilder.RenameColumn(
+                name: "SerialNo",
+                table: "FileImportDetails",
+                newName: "SerialNumber");
+
+            migrationBuilder.RenameColumn(
+                name: "ReqProof",
+                table: "FileImportDetails",
+                newName: "RequestProof");
+
+            migrationBuilder.RenameColumn(
+                name: "ReqDate",
+                table: "FileImportDetails",
+                newName: "RequestDate");
+
+            migrationBuilder.RenameColumn(
+                name: "ReqCode",
+                table: "FileImportDetails",
+                newName: "RequestCode");
+
+            migrationBuilder.RenameColumn(
+                name: "RelationAcc",
+                table: "FileImportDetails",
+                newName: "RelationAccount");
+
+            migrationBuilder.RenameColumn(
+                name: "Name",
+                table: "FileImportDetails",
+                newName: "FirstName");
+
+            migrationBuilder.RenameColumn(
+                name: "MeliCode2",
+                table: "FileImportDetails",
+                newName: "NationalCode2");
+
+            migrationBuilder.RenameColumn(
+                name: "MeliCode1",
+                table: "FileImportDetails",
+                newName: "NationalCode");
+
+            migrationBuilder.RenameColumn(
+                name: "MaxTakeCnt",
+                table: "FileImportDetails",
+                newName: "MaxTakeCount");
+
+            migrationBuilder.RenameColumn(
+                name: "IdOstan",
+                table: "FileImportDetails",
+                newName: "ProvinceId");
+
+            migrationBuilder.RenameColumn(
+                name: "IdBranch2",
+                table: "FileImportDetails",
+                newName: "BranchId2");
+
+            migrationBuilder.RenameColumn(
+                name: "IdBranch1",
+                table: "FileImportDetails",
+                newName: "BranchId1");
+
+            migrationBuilder.RenameColumn(
+                name: "Family",
+                table: "FileImportDetails",
+                newName: "LastName");
+
+            migrationBuilder.RenameColumn(
+                name: "CustomerNo2",
+                table: "FileImportDetails",
+                newName: "CustomerNumber1");
+
+            migrationBuilder.RenameColumn(
+                name: "CusomerType",
+                table: "FileImportDetails",
+                newName: "CustomerType");
+
+            migrationBuilder.RenameColumn(
+                name: "CardNo",
+                table: "FileImportDetails",
+                newName: "CardNumber");
+
+            migrationBuilder.RenameColumn(
+                name: "BeforeCardNo",
+                table: "FileImportDetails",
+                newName: "BeforeCardNumber");
+
+            migrationBuilder.RenameColumn(
+                name: "BatchReq",
+                table: "FileImportDetails",
+                newName: "BatchRequest");
+
+            migrationBuilder.RenameColumn(
+                name: "AccType",
+                table: "FileImportDetails",
+                newName: "AccountType");
+
+            migrationBuilder.RenameColumn(
+                name: "AccNo",
+                table: "FileImportDetails",
+                newName: "AccountNumber");
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RequestDate",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2");
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "RegisterAt",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "Branchs",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "Branchs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "Branchs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "Branchs",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "Branchs",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "Branchs",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "Branchs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "Branchs",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AlterColumn<long>(
+                name: "Id",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "bigint",
+                nullable: false)
+                .Annotation("SqlServer:Identity", "1, 1");
+
+            migrationBuilder.AddColumn<string>(
+                name: "ApiKey",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "AuthorizationType",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(100)",
+                maxLength: 100,
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<int>(
+                name: "DeathTime",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "int",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<int>(
+                name: "MaxTry",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "int",
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "Password",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(100)",
+                maxLength: 100,
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "ServiceApiUrl",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(1000)",
+                maxLength: 1000,
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "ServiceBaseUrl",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(500)",
+                maxLength: 500,
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "ServiceCode",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(8)",
+                maxLength: 8,
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "ServiceNameEn",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "ServiceNameFa",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "Token",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(2000)",
+                maxLength: 2000,
+                nullable: true);
+
+            migrationBuilder.AddColumn<string>(
+                name: "UserName",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(100)",
+                maxLength: 100,
+                nullable: true);
+
+            migrationBuilder.AddColumn<int>(
+                name: "UsingTimeSpan",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "int",
+                nullable: true);
+
+            migrationBuilder.AlterColumn<long>(
+                name: "Id",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "bigint",
+                nullable: false,
+                oldClrType: typeof(int),
+                oldType: "int")
+                .Annotation("SqlServer:Identity", "1, 1")
+                .OldAnnotation("SqlServer:Identity", "1, 1");
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Wage",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(8)",
+                oldMaxLength: 8,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UseCard",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(1)",
+                oldMaxLength: 1,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UpdateCode",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(8)",
+                oldMaxLength: 8,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "TelNumber",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(11)",
+                oldMaxLength: 11,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "TelBankPass",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(16)",
+                oldMaxLength: 16,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ReqProof",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(2)",
+                oldMaxLength: 2,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ReqCode",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(4)",
+                oldMaxLength: 4,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "PostCode",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(10)",
+                oldMaxLength: 10,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Name",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(40)",
+                oldMaxLength: 40,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MeliCode2",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(10)",
+                oldMaxLength: 10,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MeliCode1",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(10)",
+                oldMaxLength: 10);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MaxFinancial",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(12)",
+                oldMaxLength: 12,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Insure",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(1)",
+                oldMaxLength: 1,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Info4",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(1)",
+                oldMaxLength: 1,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Info3",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(1)",
+                oldMaxLength: 1,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Info2",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(1)",
+                oldMaxLength: 1,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Info1",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(1)",
+                oldMaxLength: 1,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "IdBranch2",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(4)",
+                oldMaxLength: 4);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "IdBranch1",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(4)",
+                oldMaxLength: 4);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Family",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(40)",
+                oldMaxLength: 40,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CustomerNo2",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(10)",
+                oldMaxLength: 10,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CustomerNo1",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(10)",
+                oldMaxLength: 10,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CusomerType",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(2)",
+                oldMaxLength: 2,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ConnectAccNo",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(1)",
+                oldMaxLength: 1,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardType",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(4)",
+                oldMaxLength: 4,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardNo",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(16)",
+                oldMaxLength: 16,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardName",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(70)",
+                oldMaxLength: 70,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BranchNameFa",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(40)",
+                oldMaxLength: 40,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BranchNameEn",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(40)",
+                oldMaxLength: 40,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BranchAddress2",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(200)",
+                oldMaxLength: 200,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BranchAddress1",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(200)",
+                oldMaxLength: 200,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BirthDate",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(8)",
+                oldMaxLength: 8,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BatchReq",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(1)",
+                oldMaxLength: 1,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Address",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(200)",
+                oldMaxLength: 200,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccType",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(2)",
+                oldMaxLength: 2,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccOwnerCnt",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(2)",
+                oldMaxLength: 2,
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccNo",
+                table: "TempFileImportInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "char(13)",
+                oldMaxLength: 13);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                table: "TempFileImportInfo",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                table: "TempFileImportInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                table: "TempFileImportInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                table: "TempFileImportInfo",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                table: "TempFileImportInfo",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                table: "TempFileImportInfo",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                table: "TempFileImportInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                table: "TempFileImportInfo",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "StateName",
+                table: "States",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(200)",
+                oldMaxLength: 200);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "StateMessage",
+                table: "States",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(500)",
+                oldMaxLength: 500);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "StateCode",
+                table: "States",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(8)",
+                oldMaxLength: 8);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MessageColor",
+                table: "States",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(8)",
+                oldMaxLength: 8);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                table: "States",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                table: "States",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                table: "States",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                table: "States",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                table: "States",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                table: "States",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                table: "States",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                table: "States",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "OperationFaName",
+                table: "Operations",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(500)",
+                oldMaxLength: 500);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "OperationEngName",
+                table: "Operations",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(200)",
+                oldMaxLength: 200);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "OperationCode",
+                table: "Operations",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(6)",
+                oldMaxLength: 6);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                table: "Operations",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                table: "Operations",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                table: "Operations",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                table: "Operations",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                table: "Operations",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                table: "Operations",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                table: "Operations",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                table: "Operations",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FileType",
+                table: "ImportFileInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(6)",
+                oldMaxLength: 6);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FileSerie",
+                table: "ImportFileInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(4)",
+                oldMaxLength: 4);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FileName",
+                table: "ImportFileInfo",
+                type: "nvarchar(max)",
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(40)",
+                oldMaxLength: 40);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                table: "ImportFileInfo",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                table: "ImportFileInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                table: "ImportFileInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                table: "ImportFileInfo",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                table: "ImportFileInfo",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                table: "ImportFileInfo",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                table: "ImportFileInfo",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                table: "ImportFileInfo",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UserName",
+                table: "FileImportLogs",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نام کاربر",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(30)",
+                oldMaxLength: 30,
+                oldNullable: true,
+                oldComment: "نام کاربر");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "UpdateAt",
+                table: "FileImportLogs",
+                type: "datetime2",
+                nullable: true,
+                comment: "تاریخ ویرایش",
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2",
+                oldNullable: true,
+                oldDefaultValueSql: "GETDATE()",
+                oldComment: "تاریخ ویرایش");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "RegisterAt",
+                table: "FileImportLogs",
+                type: "datetime2",
+                nullable: false,
+                comment: "تاریخ ایجاد",
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2",
+                oldDefaultValueSql: "GETDATE()",
+                oldComment: "تاریخ ایجاد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FileName",
+                table: "FileImportLogs",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نام فایل",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(100)",
+                oldMaxLength: 100,
+                oldComment: "نام فایل");
+
+            migrationBuilder.AlterColumn<decimal>(
+                name: "DebitAmount",
+                table: "FileImportLogs",
+                type: "decimal(18,2)",
+                nullable: true,
+                comment: "مبلغ بدهی",
+                oldClrType: typeof(decimal),
+                oldType: "decimal(18,0)",
+                oldPrecision: 18,
+                oldNullable: true,
+                oldComment: "مبلغ بدهی");
+
+            migrationBuilder.AlterColumn<decimal>(
+                name: "CreditAmount",
+                table: "FileImportLogs",
+                type: "decimal(18,2)",
+                nullable: true,
+                comment: "مبلغ اعتبار",
+                oldClrType: typeof(decimal),
+                oldType: "decimal(18,0)",
+                oldPrecision: 18,
+                oldNullable: true,
+                oldComment: "مبلغ اعتبار");
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                table: "FileImportLogs",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                table: "FileImportLogs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                table: "FileImportLogs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                table: "FileImportLogs",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                table: "FileImportLogs",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                table: "FileImportLogs",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                table: "FileImportLogs",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<byte[]>(
+                name: "RowVersion",
+                table: "FileImportLogs",
+                type: "rowversion",
+                rowVersion: true,
+                nullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Wage",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "دستمزد",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(8)",
+                oldMaxLength: 8,
+                oldNullable: true,
+                oldComment: "دستمزد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UserId",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "کاربر",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "کاربر");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UpdateCode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "کد بروزرسانی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(8)",
+                oldMaxLength: 8,
+                oldNullable: true,
+                oldComment: "کد بروزرسانی");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "UpdateAt",
+                table: "FileImportDetails",
+                type: "datetime2",
+                nullable: true,
+                comment: "تاریخ ویرایش",
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2",
+                oldNullable: true,
+                oldDefaultValueSql: "GETDATE()",
+                oldComment: "تاریخ ویرایش");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "TelNumber",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "شماره تلفن",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(12)",
+                oldMaxLength: 12,
+                oldNullable: true,
+                oldComment: "شماره تلفن");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "SubOrganCode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "کد زیرمجموعه ارگان",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(4)",
+                oldMaxLength: 4,
+                oldNullable: true,
+                oldComment: "کد زیرمجموعه ارگان");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "SmartExpireDate",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "تاریخ انقضا هوشمند",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "تاریخ انقضا هوشمند");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RemainBeforeCharge",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "مبلغ باقی مانده قبل از شارژ",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "مبلغ باقی مانده قبل از شارژ");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RemainAfterCharge",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "مبلغ باقی مانده بعد از شارژ",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "مبلغ باقی مانده بعد از شارژ");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "RegisterAt",
+                table: "FileImportDetails",
+                type: "datetime2",
+                nullable: false,
+                comment: "تاریخ ایجاد",
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2",
+                oldDefaultValueSql: "GETDATE()",
+                oldComment: "تاریخ ایجاد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "PursuitCode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "کد پیگیری",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(20)",
+                oldMaxLength: 20,
+                oldNullable: true,
+                oldComment: "کد پیگیری");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "PrivateData",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "تاریخ خصوصی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(62)",
+                oldMaxLength: 62,
+                oldNullable: true,
+                oldComment: "تاریخ خصوصی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "PostCode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "کد پستی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(10)",
+                oldMaxLength: 10,
+                oldNullable: true,
+                oldComment: "کد پستی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "OrganCode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "کد ارگان",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(6)",
+                oldMaxLength: 6,
+                oldNullable: true,
+                oldComment: "کد ارگان");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Mobile",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "شماره تلفن همراه",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(12)",
+                oldMaxLength: 12,
+                oldNullable: true,
+                oldComment: "شماره تلفن همراه");
+
+            migrationBuilder.AlterColumn<int>(
+                name: "MaxTryGetBarcode",
+                table: "FileImportDetails",
+                type: "int",
+                nullable: false,
+                comment: "حداکثر تلاش برای دریافت بارکد",
+                oldClrType: typeof(int),
+                oldType: "int",
+                oldDefaultValue: 0,
+                oldComment: "حداکثر تلاش برای دریافت بارکد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MaxTakeAmount",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "حداکثر مبلغ قابل دریافت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "حداکثر مبلغ قابل دریافت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MagnaCode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "؟؟",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(13)",
+                oldMaxLength: 13,
+                oldNullable: true,
+                oldComment: "؟؟");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "InvoiceAddress",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "آدرس فاکتور",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(140)",
+                oldMaxLength: 140,
+                oldNullable: true,
+                oldComment: "آدرس فاکتور");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "InsureDate",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "تاریخ بیمه",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(6)",
+                oldMaxLength: 6,
+                oldNullable: true,
+                oldComment: "تاریخ بیمه");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Insure",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "بیمه / ضمانت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(1)",
+                oldMaxLength: 1,
+                oldNullable: true,
+                oldComment: "بیمه / ضمانت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ExportFiles",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "فایل خروجی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(200)",
+                oldMaxLength: 200,
+                oldNullable: true,
+                oldComment: "فایل خروجی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ExpireDate",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "تاریخ انقضا",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(4)",
+                oldMaxLength: 4,
+                oldNullable: true,
+                oldComment: "تاریخ انقضا");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CreditAmount",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "مبلغ اعتبار",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "مبلغ اعتبار");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ChargeAmount",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "مبلغ شارژ",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "مبلغ شارژ");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardType",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نوع کارت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(4)",
+                oldMaxLength: 4,
+                oldNullable: true,
+                oldComment: "نوع کارت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardPass2",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "رمز کارت 2",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "رمز کارت 2");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardName2",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نام کارت 2",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(33)",
+                oldMaxLength: 33,
+                oldNullable: true,
+                oldComment: "نام کارت 2");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardName",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نام کارت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(70)",
+                oldMaxLength: 70,
+                oldNullable: true,
+                oldComment: "نام کارت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Cvv2",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "Cvv2",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "Cvv2");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Cvv",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "CVV",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "CVV");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Barcode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "بارکد",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(40)",
+                oldMaxLength: 40,
+                oldNullable: true,
+                oldComment: "بارکد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Address",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "آدرس",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(200)",
+                oldMaxLength: 200,
+                oldNullable: true,
+                oldComment: "آدرس");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "SerialNumber",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "شماره سریال",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(2)",
+                oldMaxLength: 2,
+                oldNullable: true,
+                oldComment: "شماره سریال");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RequestProof",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "درخواست مدارک",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(2)",
+                oldMaxLength: 2,
+                oldNullable: true,
+                oldComment: "درخواست مدارک");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RequestDate",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "تاریخ درخواست",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(8)",
+                oldMaxLength: 8,
+                oldNullable: true,
+                oldComment: "تاریخ درخواست");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RequestCode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "توضیحات",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(4)",
+                oldMaxLength: 4,
+                oldNullable: true,
+                oldComment: "توضیحات");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RelationAccount",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "حساب رابطه ای",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(1)",
+                oldMaxLength: 1,
+                oldNullable: true,
+                oldComment: "حساب رابطه ای");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FirstName",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نام",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(40)",
+                oldMaxLength: 40,
+                oldNullable: true,
+                oldComment: "نام");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "NationalCode2",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "کدملی2/شناسه ملی2/کد فراگیر2",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "کدملی2/شناسه ملی2/کد فراگیر2");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "NationalCode",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "کدملی/شناسه ملی/کد فراگیر",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "کدملی/شناسه ملی/کد فراگیر");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MaxTakeCount",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: " حداکثر تعداد قابل دریافت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: " حداکثر تعداد قابل دریافت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ProvinceId",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "استان",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(2)",
+                oldMaxLength: 2,
+                oldNullable: true,
+                oldComment: "استان");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "LastName",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نام خانوادگی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(40)",
+                oldMaxLength: 40,
+                oldNullable: true,
+                oldComment: "نام خانوادگی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CustomerNumber1",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "شماره مشتری 1",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(10)",
+                oldMaxLength: 10,
+                oldNullable: true,
+                oldComment: "شماره مشتری 1");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CustomerType",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نوع مشتری",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(2)",
+                oldMaxLength: 2,
+                oldNullable: true,
+                oldComment: "نوع مشتری");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardNumber",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "شماره کارت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "شماره کارت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BeforeCardNumber",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "شماره کارت قبلی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(16)",
+                oldMaxLength: 16,
+                oldNullable: true,
+                oldComment: "شماره کارت قبلی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BatchRequest",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "درخواست گروهی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(1)",
+                oldMaxLength: 1,
+                oldNullable: true,
+                oldComment: "درخواست گروهی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccountType",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "نوع حساب",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(2)",
+                oldMaxLength: 2,
+                oldNullable: true,
+                oldComment: "نوع حساب");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccountNumber",
+                table: "FileImportDetails",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "شماره حساب",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(13)",
+                oldMaxLength: 13,
+                oldNullable: true,
+                oldComment: "شماره حساب");
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "CreationTime",
+                table: "FileImportDetails",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
+
+            migrationBuilder.AddColumn<long>(
+                name: "CreatorUserId",
+                table: "FileImportDetails",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "DeleterUserId",
+                table: "FileImportDetails",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "DeletionTime",
+                table: "FileImportDetails",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsDeleted",
+                table: "FileImportDetails",
+                type: "bit",
+                nullable: false,
+                defaultValue: false);
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "LastModificationTime",
+                table: "FileImportDetails",
+                type: "datetime2",
+                nullable: true);
+
+            migrationBuilder.AddColumn<long>(
+                name: "LastModifierUserId",
+                table: "FileImportDetails",
+                type: "bigint",
+                nullable: true);
+
+            migrationBuilder.CreateTable(
+                name: "ApiLogs",
+                columns: table => new
+                {
+                    Id = table.Column<long>(type: "bigint", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
+                    ExternalServiceId = table.Column<long>(type: "bigint", nullable: false),
+                    RequestBody = table.Column<string>(type: "nvarchar(max)", nullable: true, comment: "بدنه درخواست به Json"),
+                    ResponseBody = table.Column<string>(type: "nvarchar(max)", nullable: true, comment: "بدنه پاسخ دریافت شده از Api به json"),
+                    ExcutionTime = table.Column<int>(type: "int", nullable: false, comment: "مدت زمان اجرا به میلی ثانیه"),
+                    ResponseTime = table.Column<DateTime>(type: "datetime2", nullable: false, comment: "زمان دریافت پاسخ"),
+                    IsSuccess = table.Column<bool>(type: "bit", nullable: false, comment: "وضعیت دریافت پاسخ از وب سرویس"),
+                    EcexptionJson = table.Column<string>(type: "nvarchar(max)", nullable: true, comment: "خطای دریافتی در صورت وجود"),
+                    RequestDate = table.Column<DateTime>(type: "datetime2", nullable: false),
+                    CreationTime = table.Column<DateTime>(type: "datetime2", nullable: false),
+                    CreatorUserId = table.Column<long>(type: "bigint", nullable: true),
+                    LastModificationTime = table.Column<DateTime>(type: "datetime2", nullable: true),
+                    LastModifierUserId = table.Column<long>(type: "bigint", nullable: true),
+                    IsDeleted = table.Column<bool>(type: "bit", nullable: false, defaultValue: false),
+                    DeleterUserId = table.Column<long>(type: "bigint", nullable: true),
+                    DeletionTime = table.Column<DateTime>(type: "datetime2", nullable: true),
+                    RowVersion = table.Column<byte[]>(type: "rowversion", rowVersion: true, nullable: true)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_ApiLogs", x => x.Id);
+                    table.ForeignKey(
+                        name: "FK_ApiLogs_ApiLogs_ExternalServiceId",
+                        column: x => x.ExternalServiceId,
+                        principalSchema: "CARD",
+                        principalTable: "ApiLogs",
+                        principalColumn: "Id",
+                        onDelete: ReferentialAction.Cascade);
+                });
+
+            migrationBuilder.CreateIndex(
+                name: "IX_ApiLogs_ExternalServiceId",
+                table: "ApiLogs",
+                column: "ExternalServiceId");
+
+            migrationBuilder.AddForeignKey(
+                name: "FK_FileImportDetails_FileImportLogs_FileImportLogId",
+                table: "FileImportDetails",
+                column: "FileImportLogId",
+                principalTable: "FileImportLogs",
+                principalColumn: "Id",
+                onDelete: ReferentialAction.Cascade);
+
+            migrationBuilder.AddForeignKey(
+                name: "FK_FileImportLogs_FileTypeConfigs_FileTypeConfigId",
+                table: "FileImportLogs",
+                column: "FileTypeConfigId",
+                principalSchema: "CARD",
+                principalTable: "FileTypeConfigs",
+                principalColumn: "FileType");
+
+            migrationBuilder.AddForeignKey(
+                name: "FK_FileImportLogs_States_StateId",
+                table: "FileImportLogs",
+                column: "StateId",
+                principalTable: "States",
+                principalColumn: "Id",
+                onDelete: ReferentialAction.Cascade);
+        }
+
+        /// <inheritdoc />
+        protected override void Down(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.DropForeignKey(
+                name: "FK_FileImportDetails_FileImportLogs_FileImportLogId",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropForeignKey(
+                name: "FK_FileImportLogs_FileTypeConfigs_FileTypeConfigId",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropForeignKey(
+                name: "FK_FileImportLogs_States_StateId",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropTable(
+                name: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "TempFileImportInfoNewStructure");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "RegisterAt",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "Branchs");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "Branchs");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "Branchs");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "Branchs");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "Branchs");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "Branchs");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "Branchs");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "Branchs");
+
+            migrationBuilder.DropColumn(
+                name: "ApiKey",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "AuthorizationType",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "DeathTime",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "MaxTry",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "Password",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ServiceApiUrl",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ServiceBaseUrl",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ServiceCode",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ServiceNameEn",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "ServiceNameFa",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "Token",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "UserName",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "UsingTimeSpan",
+                schema: "CARD",
+                table: "ApiLogs");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                schema: "CARD",
+                table: "ApiErrorStatus");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                schema: "CARD",
+                table: "ApiErrorStatus");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                schema: "CARD",
+                table: "ApiErrorStatus");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                schema: "CARD",
+                table: "ApiErrorStatus");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                schema: "CARD",
+                table: "ApiErrorStatus");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                schema: "CARD",
+                table: "ApiErrorStatus");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                schema: "CARD",
+                table: "ApiErrorStatus");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                schema: "CARD",
+                table: "ApiErrorStatus");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                table: "TempFileImportInfo");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                table: "TempFileImportInfo");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                table: "TempFileImportInfo");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                table: "TempFileImportInfo");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                table: "TempFileImportInfo");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                table: "TempFileImportInfo");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                table: "TempFileImportInfo");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                table: "TempFileImportInfo");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                table: "States");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                table: "States");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                table: "States");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                table: "States");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                table: "States");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                table: "States");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                table: "States");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                table: "States");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                table: "Operations");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                table: "Operations");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                table: "Operations");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                table: "Operations");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                table: "Operations");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                table: "Operations");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                table: "Operations");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                table: "Operations");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                table: "ImportFileInfo");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                table: "ImportFileInfo");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                table: "ImportFileInfo");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                table: "ImportFileInfo");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                table: "ImportFileInfo");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                table: "ImportFileInfo");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                table: "ImportFileInfo");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                table: "ImportFileInfo");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "RowVersion",
+                table: "FileImportLogs");
+
+            migrationBuilder.DropColumn(
+                name: "CreationTime",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "CreatorUserId",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "DeleterUserId",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "DeletionTime",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "IsDeleted",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "LastModificationTime",
+                table: "FileImportDetails");
+
+            migrationBuilder.DropColumn(
+                name: "LastModifierUserId",
+                table: "FileImportDetails");
+
+            migrationBuilder.RenameTable(
+                name: "TempFileImportInfo",
+                newName: "TempFileImportInfo",
+                newSchema: "CARD");
+
+            migrationBuilder.RenameTable(
+                name: "States",
+                newName: "States",
+                newSchema: "CARD");
+
+            migrationBuilder.RenameTable(
+                name: "Operations",
+                newName: "Operations",
+                newSchema: "CARD");
+
+            migrationBuilder.RenameTable(
+                name: "ImportFileInfo",
+                newName: "ImportFileInfo",
+                newSchema: "CARD");
+
+            migrationBuilder.RenameTable(
+                name: "FileImportLogs",
+                newName: "FileImportLogs",
+                newSchema: "CARD");
+
+            migrationBuilder.RenameTable(
+                name: "FileImportDetails",
+                newName: "FileImportDetails",
+                newSchema: "CARD");
+
+            migrationBuilder.RenameColumn(
+                name: "TransactionCount",
+                schema: "CARD",
+                table: "FileImportLogs",
+                newName: "TransCnt");
+
+            migrationBuilder.RenameColumn(
+                name: "SendDataGroupId",
+                schema: "CARD",
+                table: "FileImportLogs",
+                newName: "SendDataGroup");
+
+            migrationBuilder.RenameColumn(
+                name: "IsUpdateRemaing",
+                schema: "CARD",
+                table: "FileImportLogs",
+                newName: "IsUpdateMande");
+
+            migrationBuilder.RenameColumn(
+                name: "FileTypeConfigId",
+                schema: "CARD",
+                table: "FileImportLogs",
+                newName: "FileType");
+
+            migrationBuilder.RenameColumn(
+                name: "FileGroupId",
+                schema: "CARD",
+                table: "FileImportLogs",
+                newName: "FileGroup");
+
+            migrationBuilder.RenameIndex(
+                name: "IX_FileImportLogs_FileTypeConfigId",
+                schema: "CARD",
+                table: "FileImportLogs",
+                newName: "IX_FileImportLogs_FileType");
+
+            migrationBuilder.RenameColumn(
+                name: "Cvv2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "CVV2");
+
+            migrationBuilder.RenameColumn(
+                name: "Cvv",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "CVV");
+
+            migrationBuilder.RenameColumn(
+                name: "SerialNumber",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "SerialNo");
+
+            migrationBuilder.RenameColumn(
+                name: "RequestProof",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "ReqProof");
+
+            migrationBuilder.RenameColumn(
+                name: "RequestDate",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "ReqDate");
+
+            migrationBuilder.RenameColumn(
+                name: "RequestCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "ReqCode");
+
+            migrationBuilder.RenameColumn(
+                name: "RelationAccount",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "RelationAcc");
+
+            migrationBuilder.RenameColumn(
+                name: "ProvinceId",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "IdOstan");
+
+            migrationBuilder.RenameColumn(
+                name: "NationalCode2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "MeliCode2");
+
+            migrationBuilder.RenameColumn(
+                name: "NationalCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "MeliCode1");
+
+            migrationBuilder.RenameColumn(
+                name: "MaxTakeCount",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "MaxTakeCnt");
+
+            migrationBuilder.RenameColumn(
+                name: "LastName",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "Family");
+
+            migrationBuilder.RenameColumn(
+                name: "FirstName",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "Name");
+
+            migrationBuilder.RenameColumn(
+                name: "CustomerType",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "CusomerType");
+
+            migrationBuilder.RenameColumn(
+                name: "CustomerNumber1",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "CustomerNo2");
+
+            migrationBuilder.RenameColumn(
+                name: "CardNumber",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "CardNo");
+
+            migrationBuilder.RenameColumn(
+                name: "BranchId2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "IdBranch2");
+
+            migrationBuilder.RenameColumn(
+                name: "BranchId1",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "IdBranch1");
+
+            migrationBuilder.RenameColumn(
+                name: "BeforeCardNumber",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "BeforeCardNo");
+
+            migrationBuilder.RenameColumn(
+                name: "BatchRequest",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "BatchReq");
+
+            migrationBuilder.RenameColumn(
+                name: "AccountType",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "AccType");
+
+            migrationBuilder.RenameColumn(
+                name: "AccountNumber",
+                schema: "CARD",
+                table: "FileImportDetails",
+                newName: "AccNo");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "RequestDate",
+                schema: "CARD",
+                table: "OnlineCardRequestInfo",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+
+            migrationBuilder.AddColumn<string>(
+                name: "EcexptionJson",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "خطای دریافتی در صورت وجود");
+
+            migrationBuilder.AddColumn<int>(
+                name: "ExcutionTime",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "int",
+                nullable: false,
+                defaultValue: 0,
+                comment: "مدت زمان اجرا به میلی ثانیه");
+
+            migrationBuilder.AddColumn<bool>(
+                name: "IsSuccess",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "bit",
+                nullable: false,
+                defaultValue: false,
+                comment: "وضعیت دریافت پاسخ از وب سرویس");
+
+            migrationBuilder.AddColumn<string>(
+                name: "RequestBody",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "بدنه درخواست به Json");
+
+            migrationBuilder.AddColumn<string>(
+                name: "ResponseBody",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(max)",
+                nullable: true,
+                comment: "بدنه پاسخ دریافت شده از Api به json");
+
+            migrationBuilder.AddColumn<DateTime>(
+                name: "ResponseTime",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "datetime2",
+                nullable: false,
+                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                comment: "زمان دریافت پاسخ");
+
+            migrationBuilder.AddColumn<string>(
+                name: "ServiceName",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(50)",
+                maxLength: 50,
+                nullable: true,
+                comment: "نام سرویس");
+
+            migrationBuilder.AddColumn<string>(
+                name: "Url",
+                schema: "CARD",
+                table: "ApiLogs",
+                type: "nvarchar(150)",
+                maxLength: 150,
+                nullable: true,
+                comment: "آدرس Api فراخوانی شده");
+
+            migrationBuilder.AlterColumn<int>(
+                name: "Id",
+                schema: "CARD",
+                table: "ApiErrorStatus",
+                type: "int",
+                nullable: false,
+                oldClrType: typeof(long),
+                oldType: "bigint")
+                .Annotation("SqlServer:Identity", "1, 1")
+                .OldAnnotation("SqlServer:Identity", "1, 1");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Wage",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(8)",
+                maxLength: 8,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UseCard",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(1)",
+                maxLength: 1,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UpdateCode",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(8)",
+                maxLength: 8,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "TelNumber",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(11)",
+                maxLength: 11,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "TelBankPass",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(16)",
+                maxLength: 16,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ReqProof",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(2)",
+                maxLength: 2,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ReqCode",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(4)",
+                maxLength: 4,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "PostCode",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(10)",
+                maxLength: 10,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Name",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MeliCode2",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(10)",
+                maxLength: 10,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MeliCode1",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(10)",
+                maxLength: 10,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MaxFinancial",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(12)",
+                maxLength: 12,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Insure",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(1)",
+                maxLength: 1,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Info4",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(1)",
+                maxLength: 1,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Info3",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(1)",
+                maxLength: 1,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Info2",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(1)",
+                maxLength: 1,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Info1",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(1)",
+                maxLength: 1,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "IdBranch2",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(4)",
+                maxLength: 4,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "IdBranch1",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(4)",
+                maxLength: 4,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Family",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CustomerNo2",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(10)",
+                maxLength: 10,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CustomerNo1",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(10)",
+                maxLength: 10,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CusomerType",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(2)",
+                maxLength: 2,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ConnectAccNo",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(1)",
+                maxLength: 1,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardType",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(4)",
+                maxLength: 4,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardNo",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(16)",
+                maxLength: 16,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardName",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "nvarchar(70)",
+                maxLength: 70,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BranchNameFa",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BranchNameEn",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BranchAddress2",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BranchAddress1",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BirthDate",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(8)",
+                maxLength: 8,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BatchReq",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(1)",
+                maxLength: 1,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Address",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccType",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(2)",
+                maxLength: 2,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccOwnerCnt",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(2)",
+                maxLength: 2,
+                nullable: true,
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccNo",
+                schema: "CARD",
+                table: "TempFileImportInfo",
+                type: "char(13)",
+                maxLength: 13,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "StateName",
+                schema: "CARD",
+                table: "States",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "StateMessage",
+                schema: "CARD",
+                table: "States",
+                type: "nvarchar(500)",
+                maxLength: 500,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "StateCode",
+                schema: "CARD",
+                table: "States",
+                type: "nvarchar(8)",
+                maxLength: 8,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MessageColor",
+                schema: "CARD",
+                table: "States",
+                type: "nvarchar(8)",
+                maxLength: 8,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "OperationFaName",
+                schema: "CARD",
+                table: "Operations",
+                type: "nvarchar(500)",
+                maxLength: 500,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "OperationEngName",
+                schema: "CARD",
+                table: "Operations",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "OperationCode",
+                schema: "CARD",
+                table: "Operations",
+                type: "nvarchar(6)",
+                maxLength: 6,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FileType",
+                schema: "CARD",
+                table: "ImportFileInfo",
+                type: "nvarchar(6)",
+                maxLength: 6,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FileSerie",
+                schema: "CARD",
+                table: "ImportFileInfo",
+                type: "nvarchar(4)",
+                maxLength: 4,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FileName",
+                schema: "CARD",
+                table: "ImportFileInfo",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: false,
+                defaultValue: "",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true);
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UserName",
+                schema: "CARD",
+                table: "FileImportLogs",
+                type: "nvarchar(30)",
+                maxLength: 30,
+                nullable: true,
+                comment: "نام کاربر",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نام کاربر");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "UpdateAt",
+                schema: "CARD",
+                table: "FileImportLogs",
+                type: "datetime2",
+                nullable: true,
+                defaultValueSql: "GETDATE()",
+                comment: "تاریخ ویرایش",
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2",
+                oldNullable: true,
+                oldComment: "تاریخ ویرایش");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "RegisterAt",
+                schema: "CARD",
+                table: "FileImportLogs",
+                type: "datetime2",
+                nullable: false,
+                defaultValueSql: "GETDATE()",
+                comment: "تاریخ ایجاد",
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2",
+                oldComment: "تاریخ ایجاد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "FileName",
+                schema: "CARD",
+                table: "FileImportLogs",
+                type: "nvarchar(100)",
+                maxLength: 100,
+                nullable: false,
+                defaultValue: "",
+                comment: "نام فایل",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نام فایل");
+
+            migrationBuilder.AlterColumn<decimal>(
+                name: "DebitAmount",
+                schema: "CARD",
+                table: "FileImportLogs",
+                type: "decimal(18,0)",
+                precision: 18,
+                nullable: true,
+                comment: "مبلغ بدهی",
+                oldClrType: typeof(decimal),
+                oldType: "decimal(18,2)",
+                oldNullable: true,
+                oldComment: "مبلغ بدهی");
+
+            migrationBuilder.AlterColumn<decimal>(
+                name: "CreditAmount",
+                schema: "CARD",
+                table: "FileImportLogs",
+                type: "decimal(18,0)",
+                precision: 18,
+                nullable: true,
+                comment: "مبلغ اعتبار",
+                oldClrType: typeof(decimal),
+                oldType: "decimal(18,2)",
+                oldNullable: true,
+                oldComment: "مبلغ اعتبار");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Wage",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(8)",
+                maxLength: 8,
+                nullable: true,
+                comment: "دستمزد",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "دستمزد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UserId",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "کاربر",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "کاربر");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "UpdateCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(8)",
+                maxLength: 8,
+                nullable: true,
+                comment: "کد بروزرسانی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "کد بروزرسانی");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "UpdateAt",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "datetime2",
+                nullable: true,
+                defaultValueSql: "GETDATE()",
+                comment: "تاریخ ویرایش",
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2",
+                oldNullable: true,
+                oldComment: "تاریخ ویرایش");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "TelNumber",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(12)",
+                maxLength: 12,
+                nullable: true,
+                comment: "شماره تلفن",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "شماره تلفن");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "SubOrganCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(4)",
+                maxLength: 4,
+                nullable: true,
+                comment: "کد زیرمجموعه ارگان",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "کد زیرمجموعه ارگان");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "SmartExpireDate",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "تاریخ انقضا هوشمند",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "تاریخ انقضا هوشمند");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RemainBeforeCharge",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "مبلغ باقی مانده قبل از شارژ",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "مبلغ باقی مانده قبل از شارژ");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RemainAfterCharge",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "مبلغ باقی مانده بعد از شارژ",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "مبلغ باقی مانده بعد از شارژ");
+
+            migrationBuilder.AlterColumn<DateTime>(
+                name: "RegisterAt",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "datetime2",
+                nullable: false,
+                defaultValueSql: "GETDATE()",
+                comment: "تاریخ ایجاد",
+                oldClrType: typeof(DateTime),
+                oldType: "datetime2",
+                oldComment: "تاریخ ایجاد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "PursuitCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(20)",
+                maxLength: 20,
+                nullable: true,
+                comment: "کد پیگیری",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "کد پیگیری");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "PrivateData",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(62)",
+                maxLength: 62,
+                nullable: true,
+                comment: "تاریخ خصوصی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "تاریخ خصوصی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "PostCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(10)",
+                maxLength: 10,
+                nullable: true,
+                comment: "کد پستی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "کد پستی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "OrganCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(6)",
+                maxLength: 6,
+                nullable: true,
+                comment: "کد ارگان",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "کد ارگان");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Mobile",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(12)",
+                maxLength: 12,
+                nullable: true,
+                comment: "شماره تلفن همراه",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "شماره تلفن همراه");
+
+            migrationBuilder.AlterColumn<int>(
+                name: "MaxTryGetBarcode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "int",
+                nullable: false,
+                defaultValue: 0,
+                comment: "حداکثر تلاش برای دریافت بارکد",
+                oldClrType: typeof(int),
+                oldType: "int",
+                oldComment: "حداکثر تلاش برای دریافت بارکد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MaxTakeAmount",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "حداکثر مبلغ قابل دریافت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "حداکثر مبلغ قابل دریافت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MagnaCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(13)",
+                maxLength: 13,
+                nullable: true,
+                comment: "؟؟",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "؟؟");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "InvoiceAddress",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(140)",
+                maxLength: 140,
+                nullable: true,
+                comment: "آدرس فاکتور",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "آدرس فاکتور");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "InsureDate",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(6)",
+                maxLength: 6,
+                nullable: true,
+                comment: "تاریخ بیمه",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "تاریخ بیمه");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Insure",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(1)",
+                maxLength: 1,
+                nullable: true,
+                comment: "بیمه / ضمانت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "بیمه / ضمانت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ExportFiles",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true,
+                comment: "فایل خروجی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "فایل خروجی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ExpireDate",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(4)",
+                maxLength: 4,
+                nullable: true,
+                comment: "تاریخ انقضا",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "تاریخ انقضا");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CVV2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "Cvv2",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "Cvv2");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CVV",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "CVV",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "CVV");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CreditAmount",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "مبلغ اعتبار",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "مبلغ اعتبار");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ChargeAmount",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "مبلغ شارژ",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "مبلغ شارژ");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardType",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(4)",
+                maxLength: 4,
+                nullable: true,
+                comment: "نوع کارت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نوع کارت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardPass2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "رمز کارت 2",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "رمز کارت 2");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardName2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(33)",
+                maxLength: 33,
+                nullable: true,
+                comment: "نام کارت 2",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نام کارت 2");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardName",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(70)",
+                maxLength: 70,
+                nullable: true,
+                comment: "نام کارت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نام کارت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Barcode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "بارکد",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "بارکد");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Address",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true,
+                comment: "آدرس",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "آدرس");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "SerialNo",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(2)",
+                maxLength: 2,
+                nullable: true,
+                comment: "شماره سریال",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "شماره سریال");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ReqProof",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(2)",
+                maxLength: 2,
+                nullable: true,
+                comment: "درخواست مدارک",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "درخواست مدارک");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ReqDate",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(8)",
+                maxLength: 8,
+                nullable: true,
+                comment: "تاریخ درخواست",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "تاریخ درخواست");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "ReqCode",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(4)",
+                maxLength: 4,
+                nullable: true,
+                comment: "توضیحات",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "توضیحات");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "RelationAcc",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(1)",
+                maxLength: 1,
+                nullable: true,
+                comment: "حساب رابطه ای",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "حساب رابطه ای");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "IdOstan",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(2)",
+                maxLength: 2,
+                nullable: true,
+                comment: "استان",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "استان");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MeliCode2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "کدملی2/شناسه ملی2/کد فراگیر2",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "کدملی2/شناسه ملی2/کد فراگیر2");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MeliCode1",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "کدملی/شناسه ملی/کد فراگیر",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "کدملی/شناسه ملی/کد فراگیر");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "MaxTakeCnt",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: " حداکثر تعداد قابل دریافت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: " حداکثر تعداد قابل دریافت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Family",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "نام خانوادگی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نام خانوادگی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "Name",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "نام",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نام");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CusomerType",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(2)",
+                maxLength: 2,
+                nullable: true,
+                comment: "نوع مشتری",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نوع مشتری");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CustomerNo2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(10)",
+                maxLength: 10,
+                nullable: true,
+                comment: "شماره مشتری 1",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "شماره مشتری 1");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "CardNo",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "شماره کارت",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "شماره کارت");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BeforeCardNo",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(16)",
+                maxLength: 16,
+                nullable: true,
+                comment: "شماره کارت قبلی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "شماره کارت قبلی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "BatchReq",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(1)",
+                maxLength: 1,
+                nullable: true,
+                comment: "درخواست گروهی",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "درخواست گروهی");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccType",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(2)",
+                maxLength: 2,
+                nullable: true,
+                comment: "نوع حساب",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "نوع حساب");
+
+            migrationBuilder.AlterColumn<string>(
+                name: "AccNo",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(13)",
+                maxLength: 13,
+                nullable: true,
+                comment: "شماره حساب",
+                oldClrType: typeof(string),
+                oldType: "nvarchar(max)",
+                oldNullable: true,
+                oldComment: "شماره حساب");
+
+            migrationBuilder.AddColumn<string>(
+                name: "AddressUTF",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(200)",
+                maxLength: 200,
+                nullable: true,
+                comment: "آدرس UTF");
+
+            migrationBuilder.AddColumn<string>(
+                name: "BranchAddress1",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "آدرس شعبه 1");
+
+            migrationBuilder.AddColumn<string>(
+                name: "BranchAddress2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "آدرس شعبه 2");
+
+            migrationBuilder.AddColumn<string>(
+                name: "BranchAddressUTF",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "آدرس شعبه UTF");
+
+            migrationBuilder.AddColumn<string>(
+                name: "BranchName1",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "نام شعبه 1");
+
+            migrationBuilder.AddColumn<string>(
+                name: "BranchName2",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "نام شعبه 2");
+
+            migrationBuilder.AddColumn<string>(
+                name: "BranchNameUTF",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "نام شعبه UTF");
+
+            migrationBuilder.AddColumn<string>(
+                name: "CardNameUTF",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(70)",
+                maxLength: 70,
+                nullable: true,
+                comment: "نام کارت UTF");
+
+            migrationBuilder.AddColumn<string>(
+                name: "FirstNameUTF",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "نامUTF");
+
+            migrationBuilder.AddColumn<string>(
+                name: "LastNameUTF",
+                schema: "CARD",
+                table: "FileImportDetails",
+                type: "nvarchar(40)",
+                maxLength: 40,
+                nullable: true,
+                comment: "نام خانوادگی UTF");
+
+            migrationBuilder.AddForeignKey(
+                name: "FK_FileImportDetails_FileImportLogs_FileImportLogId",
+                schema: "CARD",
+                table: "FileImportDetails",
+                column: "FileImportLogId",
+                principalSchema: "CARD",
+                principalTable: "FileImportLogs",
+                principalColumn: "Id",
+                onDelete: ReferentialAction.Restrict);
+
+            migrationBuilder.AddForeignKey(
+                name: "FK_FileImportLogs_FileTypeConfigs_FileType",
+                schema: "CARD",
+                table: "FileImportLogs",
+                column: "FileType",
+                principalSchema: "CARD",
+                principalTable: "FileTypeConfigs",
+                principalColumn: "FileType");
+
+            migrationBuilder.AddForeignKey(
+                name: "FK_FileImportLogs_States_StateId",
+                schema: "CARD",
+                table: "FileImportLogs",
+                column: "StateId",
+                principalSchema: "CARD",
+                principalTable: "States",
+                principalColumn: "Id",
+                onDelete: ReferentialAction.Restrict);
+        }
+    }
+}
