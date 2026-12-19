@@ -1,139 +1,390 @@
-Applying migration '20261129103757_CreateExternalServiceWithRelationAndBaseEntityForFullAddit'.
-11/30/2026 09:49:54.860 RelationalEventId.MigrationApplying[20402] (Microsoft.EntityFrameworkCore.Migrations) 
-      Applying migration '20261129103757_CreateExternalServiceWithRelationAndBaseEntityForFullAddit'.
-dbug: 11/30/2026 09:49:55.233 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opening connection to database 'CardIssuance' on server '192.168.213.106'.
-dbug: 11/30/2026 09:49:55.234 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opened connection to database 'CardIssuance' on server '192.168.213.106'.
-dbug: 11/30/2026 09:49:55.237 RelationalEventId.TransactionStarting[20209] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Beginning transaction with isolation level 'Unspecified'.
-dbug: 11/30/2026 09:49:55.247 RelationalEventId.TransactionStarted[20200] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Began transaction with isolation level 'ReadCommitted'.
-dbug: 11/30/2026 09:49:55.250 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 11/30/2026 09:49:55.250 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 11/30/2026 09:49:55.252 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (2ms).
-dbug: 11/30/2026 09:49:55.252 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[FileImportDetails] DROP CONSTRAINT [FK_FileImportDetails_FileImportLogs_FileImportLogId];
-11/30/2026 09:49:55.259 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[FileImportDetails] DROP CONSTRAINT [FK_FileImportDetails_FileImportLogs_FileImportLogId];
-dbug: 11/30/2026 09:49:55.259 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 11/30/2026 09:49:55.260 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 11/30/2026 09:49:55.260 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 11/30/2026 09:49:55.917 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
-Failed executing DbCommand (667ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
-fail: 11/30/2026 09:49:55.931 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Failed executing DbCommand (667ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
-dbug: 11/30/2026 09:49:55.936 RelationalEventId.TransactionDisposed[20204] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Disposing transaction.
-dbug: 11/30/2026 09:49:55.937 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuance' on server '192.168.213.106'.
-dbug: 11/30/2026 09:49:55.938 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuance' on server '192.168.213.106' (0ms).
-dbug: 11/30/2026 09:49:55.942 CoreEventId.ContextDisposed[10407] (Microsoft.EntityFrameworkCore.Infrastructure) 
-      'CardIssuanceWebDbContext' disposed.
-dbug: 11/30/2026 09:49:55.946 RelationalEventId.ConnectionDisposing[20007] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Disposing connection to database 'CardIssuance' on server '192.168.213.106'.
-dbug: 11/30/2026 09:49:55.947 RelationalEventId.ConnectionDisposed[20008] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Disposed connection to database '' on server '' (2ms).
-Microsoft.Data.SqlClient.SqlException (0x80131904): 'FK_FileImportLogs_FileTypeConfigs_FileType' is not a constraint.
-Could not drop constraint. See previous errors.
-   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
-   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
-   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
-   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
-   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteNonQueryTds(String methodName, Boolean isAsync, Int32 timeout, Boolean asyncWrite)
-   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
-   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
-   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQuery(RelationalCommandParameterObject parameterObject)
-   at Microsoft.EntityFrameworkCore.Migrations.MigrationCommand.ExecuteNonQuery(IRelationalConnection connection, IReadOnlyDictionary`2 parameterValues)
-   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQuery(IEnumerable`1 migrationCommands, IRelationalConnection connection)
-   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.Migrate(String targetMigration)
-   at Microsoft.EntityFrameworkCore.Design.Internal.MigrationsOperations.UpdateDatabase(String targetMigration, String connectionString, String contextType)
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabaseImpl(String targetMigration, String connectionString, String contextType)
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabase.<>c__DisplayClass0_0.<.ctor>b__0()
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.OperationBase.Execute(Action action)
-ClientConnectionId:8fde8b7e-8790-4fb0-8ec8-e2eac80e3402
-Error Number:3728,State:1,Class:16
-'FK_FileImportLogs_FileTypeConfigs_FileType' is not a constraint.
-Could not drop constraint. See previous errors.Applying migration '20261129103757_CreateExternalServiceWithRelationAndBaseEntityForFullAddit'.
-11/30/2026 09:49:54.860 RelationalEventId.MigrationApplying[20402] (Microsoft.EntityFrameworkCore.Migrations) 
-      Applying migration '20261129103757_CreateExternalServiceWithRelationAndBaseEntityForFullAddit'.
-dbug: 11/30/2026 09:49:55.233 RelationalEventId.ConnectionOpening[20000] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opening connection to database 'CardIssuance' on server '192.168.213.106'.
-dbug: 11/30/2026 09:49:55.234 RelationalEventId.ConnectionOpened[20001] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Opened connection to database 'CardIssuance' on server '192.168.213.106'.
-dbug: 11/30/2026 09:49:55.237 RelationalEventId.TransactionStarting[20209] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Beginning transaction with isolation level 'Unspecified'.
-dbug: 11/30/2026 09:49:55.247 RelationalEventId.TransactionStarted[20200] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Began transaction with isolation level 'ReadCommitted'.
-dbug: 11/30/2026 09:49:55.250 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 11/30/2026 09:49:55.250 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 11/30/2026 09:49:55.252 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (2ms).
-dbug: 11/30/2026 09:49:55.252 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[FileImportDetails] DROP CONSTRAINT [FK_FileImportDetails_FileImportLogs_FileImportLogId];
-11/30/2026 09:49:55.259 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[FileImportDetails] DROP CONSTRAINT [FK_FileImportDetails_FileImportLogs_FileImportLogId];
-dbug: 11/30/2026 09:49:55.259 RelationalEventId.CommandCreating[20103] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Creating DbCommand for 'ExecuteNonQuery'.
-dbug: 11/30/2026 09:49:55.260 RelationalEventId.CommandCreated[20104] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Created DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 11/30/2026 09:49:55.260 RelationalEventId.CommandInitialized[20106] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Initialized DbCommand for 'ExecuteNonQuery' (0ms).
-dbug: 11/30/2026 09:49:55.917 RelationalEventId.CommandExecuting[20100] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
-Failed executing DbCommand (667ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
-fail: 11/30/2026 09:49:55.931 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
-      Failed executing DbCommand (667ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
-      ALTER TABLE [CARD].[FileImportLogs] DROP CONSTRAINT [FK_FileImportLogs_FileTypeConfigs_FileType];
-dbug: 11/30/2026 09:49:55.936 RelationalEventId.TransactionDisposed[20204] (Microsoft.EntityFrameworkCore.Database.Transaction) 
-      Disposing transaction.
-dbug: 11/30/2026 09:49:55.937 RelationalEventId.ConnectionClosing[20002] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closing connection to database 'CardIssuance' on server '192.168.213.106'.
-dbug: 11/30/2026 09:49:55.938 RelationalEventId.ConnectionClosed[20003] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Closed connection to database 'CardIssuance' on server '192.168.213.106' (0ms).
-dbug: 11/30/2026 09:49:55.942 CoreEventId.ContextDisposed[10407] (Microsoft.EntityFrameworkCore.Infrastructure) 
-      'CardIssuanceWebDbContext' disposed.
-dbug: 11/30/2026 09:49:55.946 RelationalEventId.ConnectionDisposing[20007] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Disposing connection to database 'CardIssuance' on server '192.168.213.106'.
-dbug: 11/30/2026 09:49:55.947 RelationalEventId.ConnectionDisposed[20008] (Microsoft.EntityFrameworkCore.Database.Connection) 
-      Disposed connection to database '' on server '' (2ms).
-Microsoft.Data.SqlClient.SqlException (0x80131904): 'FK_FileImportLogs_FileTypeConfigs_FileType' is not a constraint.
-Could not drop constraint. See previous errors.
-   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
-   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
-   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
-   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
-   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteNonQueryTds(String methodName, Boolean isAsync, Int32 timeout, Boolean asyncWrite)
-   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
-   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
-   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQuery(RelationalCommandParameterObject parameterObject)
-   at Microsoft.EntityFrameworkCore.Migrations.MigrationCommand.ExecuteNonQuery(IRelationalConnection connection, IReadOnlyDictionary`2 parameterValues)
-   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQuery(IEnumerable`1 migrationCommands, IRelationalConnection connection)
-   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.Migrate(String targetMigration)
-   at Microsoft.EntityFrameworkCore.Design.Internal.MigrationsOperations.UpdateDatabase(String targetMigration, String connectionString, String contextType)
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabaseImpl(String targetMigration, String connectionString, String contextType)
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.UpdateDatabase.<>c__DisplayClass0_0.<.ctor>b__0()
-   at Microsoft.EntityFrameworkCore.Design.OperationExecutor.OperationBase.Execute(Action action)
-ClientConnectionId:8fde8b7e-8790-4fb0-8ec8-e2eac80e3402
-Error Number:3728,State:1,Class:16
-'FK_FileImportLogs_FileTypeConfigs_FileType' is not a constraint.
-Could not drop constraint. See previous errors.
+
+        /// <summary>
+        /// توضیحات
+        /// </summary>
+        [Comment("توضیحات")]
+        public string? RequestCode { get; set; }
+
+        /// <summary>
+        /// شماره کارت
+        /// </summary>
+        [Comment("شماره کارت")]
+        public string? CardNumber { get; set; }
+
+        /// <summary>
+        /// شماره حساب
+        /// </summary>
+        [Comment("شماره حساب")]
+        public string? AccountNumber { get; set; }
+
+        /// <summary>
+        /// نوع کارت
+        /// </summary>
+        [Comment("نوع کارت")]
+        public string? CardType { get; set; }
+
+        /// <summary>
+        /// درخواست گروهی
+        /// </summary>
+        [Comment("درخواست گروهی")]
+        public string? BatchRequest { get; set; }
+
+        /// <summary>
+        /// بیمه / ضمانت
+        /// </summary>
+        [Comment("بیمه / ضمانت")]
+        public string? Insure { get; set; }
+
+        /// <summary>
+        /// نوع حساب
+        /// </summary>
+        [Comment("نوع حساب")]
+        public string? AccountType { get; set; }
+
+        /// <summary>
+        /// حساب رابطه ای
+        /// </summary>
+        [Comment("حساب رابطه ای")]
+        public string? RelationAccount { get; set; }
+
+        /// <summary>
+        /// درخواست مدارک
+        /// </summary>
+        [Comment("درخواست مدارک")]
+        public string? RequestProof { get; set; }
+
+        /// <summary>
+        /// کد بروزرسانی
+        /// </summary>
+        [Comment("کد بروزرسانی")]
+        public string? UpdateCode { get; set; }
+
+        /// <summary>
+        /// شعبه 1
+        /// </summary>
+        [Comment("شعبه 1")]
+        public short? BranchId1 { get; set; }
+
+        /// <summary>
+        /// شعبه 2
+        /// </summary>
+        [Comment("شعبه 2")]
+        public short? BranchId2 { get; set; }
+
+
+
+        /// <summary>
+        /// آدرس شعبه 1
+        /// </summary>
+        [Comment("آدرس شعبه 1")]
+        public string? BranchAddress1 { get; set; }
+
+
+        /// <summary>
+        /// آدرس شعبه UTF
+        /// </summary>
+        [Comment("آدرس شعبه UTF")]
+        public string? BranchAddressUTF { get; set; }
+
+        /// <summary>
+        /// آدرس شعبه 2
+        /// </summary>
+        [Comment("آدرس شعبه 2")]
+        public string? BranchAddress2 { get; set; }
+
+        /// <summary>
+        /// نام شعبه 1
+        /// </summary>
+        [Comment("نام شعبه 1")]
+        public string? BranchName1 { get; set; }
+
+        /// <summary>
+        /// نام شعبه 2
+        /// </summary>
+        [Comment("نام شعبه 2")]
+        public string? BranchName2 { get; set; }
+
+        /// <summary>
+        /// نام شعبه UTF
+        /// </summary>
+        [Comment("نام شعبه UTF")]
+        public string? BranchNameUTF { get; set; }
+
+        /// <summary>
+        /// نام کارت
+        /// </summary>
+        [Comment("نام کارت")]
+        public string? CardName { get; set; }
+
+        /// <summary>
+        /// نام کارت UTF
+        /// </summary>
+        [Comment("نام کارت UTF")]
+        public string? CardNameUTF { get; set; }
+
+        /// <summary>
+        /// نام
+        /// </summary>
+        [Comment("نام")]
+        public string? FirstName { get; set; }
+
+        /// <summary>
+        /// نامUTF
+        /// </summary>
+        [Comment("نامUTF")]
+        public string? FirstNameUTF { get; set; }
+
+        /// <summary>
+        /// نام خانوادگی
+        /// </summary>
+        [Comment("نام خانوادگی")]
+        public string? LastName { get; set; }
+
+        /// <summary>
+        /// نام خانوادگی UTF
+        /// </summary>
+        [Comment("نام خانوادگی UTF")]
+        public string? LastNameUTF { get; set; }
+
+        /// <summary>
+        /// آدرس
+        /// </summary>
+        [Comment("آدرس")]
+        public string? Address { get; set; }
+
+        /// <summary>
+        /// آدرس UTF
+        /// </summary>
+        [Comment("آدرس UTF")]
+        public string? AddressUTF { get; set; }
+
+        /// <summary>
+        /// کد پستی
+        /// </summary>
+        [Comment("کد پستی")]
+        public string? PostCode { get; set; }
+
+        /// <summary>
+        /// شماره تلفن
+        /// </summary>
+        [Comment("شماره تلفن")]
+        public string? TelNumber { get; set; }
+
+        /// <summary>
+        /// شماره تلفن همراه
+        /// </summary>
+        [Comment("شماره تلفن همراه")]
+        public string? Mobile { get; set; }
+
+        /// <summary>
+        /// کدملی
+        /// شناسه ملی
+        /// کد فراگیر
+        /// </summary>
+        [Comment("کدملی/شناسه ملی/کد فراگیر")]
+        public string? NationalCode { get; set; }
+        /// <summary>
+        /// کدملی 2
+        /// شناسه ملی 2
+        /// کد فراگیر 2
+        /// </summary>
+        [Comment("کدملی2/شناسه ملی2/کد فراگیر2")]
+        public string? NationalCode2 { get; set; }
+
+        /// <summary>
+        /// شماره مشتری 1
+        /// </summary>
+        [Comment("شماره مشتری 1")]
+        public string? CustomerNumber1 { get; set; }
+
+        /// <summary>
+        /// شماره مشتری 2
+        /// </summary>
+        [Comment("شماره مشتری 2")]
+        public string? CustomerNumber2 { get; set; }
+
+        /// <summary>
+        /// نوع مشتری
+        /// </summary>
+        [Comment("نوع مشتری")]
+        public string? CustomerType { get; set; }
+
+        /// <summary>
+        /// کد ارگان
+        /// </summary>
+        [Comment("کد ارگان")]
+        public string? OrganCode { get; set; }
+
+        /// <summary>
+        /// کد زیرمجموعه ارگان
+        /// </summary>
+        [Comment("کد زیرمجموعه ارگان")]
+        public string? SubOrganCode { get; set; }
+
+        /// <summary>
+        /// استان
+        /// </summary>
+        [Comment("استان")]
+        public string? ProvinceId { get; set; }
+
+        /// <summary>
+        /// دستمزد
+        /// </summary>
+        [Comment("دستمزد")]
+        public string? Wage { get; set; }
+
+        /// <summary>
+        /// کد پیگیری
+        /// </summary>
+        [Comment("کد پیگیری")]
+        public string? PursuitCode { get; set; }
+
+        /// <summary>
+        /// کد پیگیری
+        /// </summary>
+        [Comment("تاریخ درخواست")]
+        public string? RequestDate { get; set; }
+
+        /// <summary>
+        /// تاریخ انقضا
+        /// </summary>
+        [Comment("تاریخ انقضا")]
+        public string? ExpireDate { get; set; }
+
+        /// <summary>
+        /// رمز کارت
+        /// </summary>
+        [Comment("رمز کارت")]
+        public string? CardPass1 { get; set; }
+
+        /// <summary>
+        /// CVV
+        /// </summary>
+        [Comment("CVV")]
+        public string? Cvv { get; set; }
+
+        /// <summary>
+        /// رمز کارت 2
+        /// </summary>
+        [Comment("رمز کارت 2")]
+        public string? CardPass2 { get; set; }
+
+        /// <summary>
+        /// Cvv2
+        /// </summary>
+        [Comment("Cvv2")]
+        public string? Cvv2 { get; set; }
+
+        /// <summary>
+        /// شماره سریال
+        /// </summary>
+        [Comment("شماره سریال")]
+        public string? SerialNumber { get; set; }
+
+
+        /// <summary>
+        /// حداکثر مبلغ قابل دریافت
+        /// </summary>
+        public string? TelBankPass { get; set; }
+
+        /// <summary>
+        /// حداکثر مبلغ قابل دریافت
+        /// </summary>
+        [Comment("حداکثر مبلغ قابل دریافت")]
+        public string? MaxTakeAmount { get; set; }
+
+        /// <summary>
+        /// حداکثر تعداد قابل دریافت
+        /// </summary>
+        [Comment(" حداکثر تعداد قابل دریافت")]
+        public string? MaxTakeCount { get; set; }
+
+        /// <summary>
+        /// مبلغ اعتبار
+        /// </summary>
+        [Comment("مبلغ اعتبار")]
+        public string? CreditAmount { get; set; }
+
+
+        /// <summary>
+        /// تاریخ فعال سازی
+        /// </summary>
+        [Comment("تاریخ فعال سازی")]
+        public string? ActiveDate { get; set; }
+
+        /// <summary>
+        /// تاریخ انقضا هوشمند
+        /// </summary>
+        [Comment("تاریخ انقضا هوشمند")]
+        public string? SmartExpireDate { get; set; }
+
+        /// <summary>
+        /// تاریخ خصوصی
+        /// </summary>
+        [Comment("تاریخ خصوصی")]
+        public string? PrivateData { get; set; }
+
+        /// <summary>
+        /// تاریخ بیمه
+        /// </summary>
+        [Comment("تاریخ بیمه")]
+        public string? InsureDate { get; set; }
+
+        /// <summary>
+        /// شماره کارت قبلی
+        /// </summary>
+        [Comment("شماره کارت قبلی")]
+        public string? BeforeCardNumber { get; set; }
+
+        /// <summary>
+        /// نوع فاکتور
+        /// </summary>
+        [Comment("نوع فاکتور")]
+        public string? InvoiceType { get; set; }
+
+        /// <summary>
+        /// آدرس فاکتور
+        /// </summary>
+        [Comment("آدرس فاکتور")]
+        public string? InvoiceAddress { get; set; }
+
+        /// <summary>
+        /// ؟؟
+        /// </summary>
+        public string? MagnaCode { get; set; }
+
+        /// <summary>
+        /// نام کارت 2
+        /// </summary>
+        [Comment("نام کارت 2")]
+        public string? CardName2 { get; set; }
+
+        /// <summary>
+        /// مبلغ شارژ
+        /// </summary>
+        [Comment("مبلغ شارژ")]
+        public string? ChargeAmount { get; set; }
+
+        /// <summary>
+        /// مبلغ باقی مانده قبل از شارژ
+        /// </summary>
+        [Comment("مبلغ باقی مانده قبل از شارژ")]
+        public string? RemainBeforeCharge { get; set; }
+
+        /// <summary>
+        /// مبلغ باقی مانده بعد از شارژ
+        /// </summary>
+        [Comment("مبلغ باقی مانده بعد از شارژ")]
+        public string? RemainAfterCharge { get; set; }
+
+        /// <summary>
+        /// فایل خروجی
+        /// </summary>
+        [Comment("فایل خروجی")]
+        public string? ExportFiles { get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [Comment("")]
+        public string? TelBankPassNumber { get; set; }
